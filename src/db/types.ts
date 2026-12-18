@@ -43,6 +43,8 @@ export interface LessonProgress {
   startedAt: number;
   completedAt?: number;
   completions: number;
+  /** Marked complete from the onboarding diagnostic rather than played through. */
+  testedOut?: boolean;
 }
 
 export interface PuzzleAttempt {

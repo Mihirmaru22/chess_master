@@ -17,7 +17,8 @@
     "test:e2e": "playwright test",
     "data:openings": "node scripts/build-openings.mjs",
     "data:puzzles": "node scripts/build-puzzles.mjs",
-    "data:verify": "VERIFY=1 vitest run"
+    "data:verify": "VERIFY=1 vitest run",
+    "engine:ladder": "LADDER=1 vitest run"
   },
   "dependencies": {
     "@fontsource-variable/figtree": "^5.3.1",
@@ -49,6 +50,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "fake-indexeddb": "^6.2.9",
+    "fzstd": "^0.1.1",
     "jsdom": "^31.3.0",
     "stockfish": "^19.0.2",
     "tailwindcss": "^4.3.5",

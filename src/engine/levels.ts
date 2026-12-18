@@ -15,7 +15,8 @@ export interface Difficulty {
  * (which makes the engine deliberately choose weaker moves among its candidate
  * list) plus depth and time limits. Moves are always legal engine moves — never
  * random. These presets are NOT calibrated Elo ratings; their relative order
- * was checked by engine-vs-engine matches (see scripts/difficulty-ladder.mjs).
+ * is checked by engine-vs-engine matches (npm run engine:ladder,
+ * scripts/difficulty-ladder.ladder.test.ts).
  */
 export const DIFFICULTIES: Record<Exclude<DifficultyId, 'custom'>, Difficulty> = {
   'very-easy': {

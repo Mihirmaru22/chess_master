@@ -1,0 +1,152 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/figtree';
+@import '@fontsource/jetbrains-mono/400.css';
+
+/* Semantic tokens: components only use these names, never raw hex values. */
+@theme {
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-sans: 'Figtree Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --color-bg: var(--cq-bg);
+  --color-surface: var(--cq-surface);
+  --color-surface-2: var(--cq-surface-2);
+  --color-surface-3: var(--cq-surface-3);
+  --color-line: var(--cq-line);
+  --color-line-strong: var(--cq-line-strong);
+  --color-fg: var(--cq-fg);
+  --color-muted: var(--cq-muted);
+  --color-faint: var(--cq-faint);
+  --color-gold: var(--cq-gold);
+  --color-gold-strong: var(--cq-gold-strong);
+  --color-gold-soft: var(--cq-gold-soft);
+  --color-on-gold: var(--cq-on-gold);
+  --color-ok: var(--cq-ok);
+  --color-ok-soft: var(--cq-ok-soft);
+  --color-bad: var(--cq-bad);
+  --color-bad-soft: var(--cq-bad-soft);
+  --color-info: var(--cq-info);
+  --color-info-soft: var(--cq-info-soft);
+  --color-warn: var(--cq-warn);
+
+  --animate-pop: pop 180ms ease-out;
+  --animate-fade: fade 200ms ease-out;
+  --animate-slide: slide 220ms ease-out;
+}
+
+@keyframes pop {
+  from { transform: scale(0.96); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slide {
+  from { transform: translateY(6px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --cq-bg: #141311;
+  --cq-surface: #1b1a17;
+  --cq-surface-2: #23211d;
+  --cq-surface-3: #2c2a25;
+  --cq-line: #33302a;
+  --cq-line-strong: #4a463e;
+  --cq-fg: #ede6d6;
+  --cq-muted: #a9a293;
+  --cq-faint: #777165;
+  --cq-gold: #c9a45c;
+  --cq-gold-strong: #dcb96e;
+  --cq-gold-soft: rgb(201 164 92 / 0.14);
+  --cq-on-gold: #1a160e;
+  --cq-ok: #7fae76;
+  --cq-ok-soft: rgb(127 174 118 / 0.14);
+  --cq-bad: #d0675a;
+  --cq-bad-soft: rgb(208 103 90 / 0.14);
+  --cq-info: #86a3c3;
+  --cq-info-soft: rgb(134 163 195 / 0.14);
+  --cq-warn: #d79a4f;
+  /* Chart series slots (validated: dataviz validate_palette, dark, all-pairs) */
+  --cq-series-1: #c8912a;
+  --cq-series-2: #338ced;
+  --cq-series-3: #e24d8b;
+  /* Board */
+  --cq-sq-light: #e8d9b8;
+  --cq-sq-dark: #a47c56;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --cq-bg: #f4f0e6;
+  --cq-surface: #fbf8f1;
+  --cq-surface-2: #f0ebdf;
+  --cq-surface-3: #e6dfcf;
+  --cq-line: #ddd5c3;
+  --cq-line-strong: #c4baa4;
+  --cq-fg: #24211b;
+  --cq-muted: #5f584b;
+  --cq-faint: #8a8271;
+  --cq-gold: #9b7430;
+  --cq-gold-strong: #7f5d21;
+  --cq-gold-soft: rgb(155 116 48 / 0.12);
+  --cq-on-gold: #fffaf0;
+  --cq-ok: #3f7a3a;
+  --cq-ok-soft: rgb(63 122 58 / 0.12);
+  --cq-bad: #b2443a;
+  --cq-bad-soft: rgb(178 68 58 / 0.1);
+  --cq-info: #3f6690;
+  --cq-info-soft: rgb(63 102 144 / 0.1);
+  --cq-warn: #a8661c;
+  /* Chart series slots (validated: light, all-pairs) */
+  --cq-series-1: #9a6a0c;
+  --cq-series-2: #257de0;
+  --cq-series-3: #c8467d;
+}
+
+[data-board='walnut'] { --cq-sq-light: #e8d9b8; --cq-sq-dark: #a47c56; }
+[data-board='slate'] { --cq-sq-light: #dfe2e1; --cq-sq-dark: #7b8b91; }
+[data-board='olive'] { --cq-sq-light: #e9e4cc; --cq-sq-dark: #8a8d5b; }
+[data-board='marble'] { --cq-sq-light: #ece8e1; --cq-sq-dark: #9a8f84; }
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--cq-bg);
+  color: var(--cq-fg);
+  font-family: var(--font-sans);
+  font-feature-settings: 'tnum' 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+[data-motion='reduced'] *,
+[data-motion='reduced'] *::before,
+[data-motion='reduced'] *::after {
+  animation-duration: 0.001ms !important;
+  transition-duration: 0.001ms !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
+
+:focus-visible {
+  outline: 2px solid var(--cq-gold);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--cq-gold-soft);
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--cq-line-strong) transparent;
+}

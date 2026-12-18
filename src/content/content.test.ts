@@ -98,3 +98,26 @@ describe('endgames, openings and other content', () => {
     }
   });
 });
+
+describe('puzzle dataset (Lichess CC0 subset)', () => {
+  it('every bundled puzzle is attributed and replays legally from its FEN', async () => {
+    const data = (await import('./puzzles/puzzles.json')).default as {
+      license?: string;
+      puzzles: { id: string; fen: string; moves: string[]; rating: number; themes: string[]; url: string }[];
+    };
+    if (data.puzzles.length === 0) return; // not generated yet: nothing is fabricated in its place
+    expect(data.license).toMatch(/CC0/);
+    const ids = new Set<string>();
+    for (const p of data.puzzles) {
+      expect(ids.has(p.id), p.id).toBe(false);
+      ids.add(p.id);
+      expect(p.url, p.id).toBe(`https://lichess.org/training/${p.id}`);
+      expect(p.moves.length, p.id).toBeGreaterThanOrEqual(2);
+      const c = new Chess(p.fen);
+      for (const uci of p.moves) {
+        c.move({ from: uci.slice(0, 2), to: uci.slice(2, 4), promotion: uci[4] });
+      }
+      if (p.themes.some((t) => /^mateIn\d$/.test(t))) expect(c.isCheckmate(), p.id).toBe(true);
+    }
+  });
+});

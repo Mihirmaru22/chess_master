@@ -10,7 +10,7 @@ export interface AppSettings {
   streak: StreakConfig;
   analysisProfile: AnalysisProfileId;
   theme: 'dark' | 'light';
-  boardTheme: 'walnut' | 'slate' | 'green';
+  boardTheme: 'walnut' | 'slate' | 'olive' | 'marble';
   showCoordinates: boolean;
   animations: boolean;
   showLegalMoves: boolean;

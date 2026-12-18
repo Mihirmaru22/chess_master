@@ -82,7 +82,8 @@ export default defineConfig({
     environment: 'jsdom',
     setupFiles: ['./vitest.setup.ts'],
     // Content verification runs the real engine over every lesson and takes minutes: npm run data:verify
-    include: process.env.VERIFY ? ['scripts/**/*.verify.test.ts'] : ['src/**/*.test.{ts,tsx}'],
+    // The difficulty ladder plays engine-vs-engine matches (slow): npm run engine:ladder
+    include: process.env.VERIFY ? ['scripts/**/*.verify.test.ts'] : process.env.LADDER ? ['scripts/**/*.ladder.test.ts'] : ['src/**/*.test.{ts,tsx}'],
     testTimeout: 30000,
     css: false,
   },

@@ -18,6 +18,9 @@ export async function exportAll(): Promise<BackupFile> {
   await db.transaction('r', TABLE_NAMES.map((t) => db.table(t)), async () => {
     for (const t of TABLE_NAMES) tables[t] = await db.table(t).toArray();
   });
+  // Never put secrets into a file that may be shared or synced: the optional
+  // Lichess token stays only in this browser.
+  tables.settings = (tables.settings ?? []).filter((r) => (r as { key?: string }).key !== 'lichessToken');
   return { format: BACKUP_FORMAT, schemaVersion: CURRENT_DB_VERSION, appVersion: '1.0.0', exportedAt: new Date().toISOString(), tables };
 }
 
@@ -42,7 +45,7 @@ const VALIDATORS: Record<TableName, Validator> = {
   trainingSessions: (r) => (isStr(r.date, 10) && isNum(r.duration) && (r.duration as number) >= 0 && (r.duration as number) < 86_400 ? null : 'invalid session'),
   xpEvents: (r) => (isNum(r.amount) && (r.amount as number) >= 0 && (r.amount as number) <= 1000 && isStr(r.source, 40) ? null : 'invalid XP event'),
   openingRepertoire: (r) => (isStr(r.openingName, 200) && isArr(r.moves) ? null : 'invalid repertoire entry'),
-  settings: (r) => (isStr(r.key, 60) ? null : 'invalid setting'),
+  settings: (r) => (isStr(r.key, 60) && r.key !== 'lichessToken' ? null : 'invalid setting'),
   socraticAnswers: (r) => (isStr(r.treeId, 60) && typeof r.correct === 'boolean' ? null : 'invalid answer'),
   externalTasks: (r) => (isStr(r.id, 80) && isStr(r.status, 10) ? null : 'invalid external task'),
   ratingSnapshots: (r) => (isNum(r.rating) && isNum(r.date) && isStr(r.source, 60) ? null : 'invalid rating snapshot'),

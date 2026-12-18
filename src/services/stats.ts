@@ -66,7 +66,7 @@ export async function achievementStats(): Promise<AchievementStats> {
     reviewsDone,
     gamesCompleted: engineGames.length,
     gamesWon: engineGames.filter((g) => g.outcome === 'win').length,
-    checkmatesDelivered: engineGames.filter((g) => g.outcome === 'win' && g.termination === 'checkmate').length,
+    checkmatesDelivered: engineGames.filter((g) => g.outcome === 'win' && /^checkmate/i.test(g.termination)).length,
     gamesAnalyzed: games.filter((g) => g.analyzed).length,
     longestStreak: streak.longest,
     repertoireGroupsFilled: ['white', 'black-vs-e4', 'black-vs-d4'].filter((g) => groups.has(g as never)).length,
