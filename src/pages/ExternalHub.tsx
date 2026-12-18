@@ -55,11 +55,11 @@ function TaskCard({ task, rec }: { task: ExternalTask; rec: ExternalTaskRecord |
           </div>
           {status === 'todo' ? (
             <div className="mt-3 flex flex-wrap items-end gap-2">
-              <label className="space-y-1 text-xs text-muted">
+              <label className="flex flex-col gap-1 text-xs text-muted">
                 {task.resultPrompt ?? 'Result (optional)'}
                 <Input value={result} onChange={(e) => setResult(e.target.value)} className="w-56" maxLength={500} />
               </label>
-              <label className="space-y-1 text-xs text-muted">
+              <label className="flex flex-col gap-1 text-xs text-muted">
                 Minutes spent
                 <Input type="number" min={0} max={240} value={minutes} onChange={(e) => setMinutes(e.target.value)} className="w-24" />
               </label>
@@ -130,11 +130,11 @@ function Ratings() {
         <CardHeader title="Public platform ratings" subtitle="Read from official public APIs using only the username. No password is asked for or stored." />
         <CardBody className="space-y-3">
           <div className="grid gap-3 sm:grid-cols-2">
-            <label className="space-y-1 text-xs text-muted">
+            <label className="flex flex-col gap-1 text-xs text-muted">
               Lichess username
               <Input value={li} onChange={(e) => setLichess(e.target.value)} />
             </label>
-            <label className="space-y-1 text-xs text-muted">
+            <label className="flex flex-col gap-1 text-xs text-muted">
               Chess.com username
               <Input value={cc} onChange={(e) => setChesscom(e.target.value)} />
             </label>

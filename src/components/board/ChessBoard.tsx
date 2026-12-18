@@ -180,10 +180,9 @@ export function ChessBoard({
             allowDragging: interactive,
             canDragPiece: ({ piece }) => interactive && piece.pieceType[0] === turn,
             onPieceDrop: ({ sourceSquare, targetSquare }) => (targetSquare ? tryMove(sourceSquare, targetSquare) : false),
+            // A click on a piece bubbles to its square, so onSquareClick alone handles both
+            // (adding onPieceClick would fire twice and toggle selections back off).
             onSquareClick,
-            onPieceClick: ({ square, piece }) => {
-              if (square) onSquareClick({ square, piece });
-            },
             squareStyles,
             arrows: boardArrows,
             allowDrawingArrows: true,

@@ -74,14 +74,14 @@ function Trainer({ all }: { all: Puzzle[] }) {
         <Card>
           <CardBody className="space-y-4">
             <div className="grid grid-cols-2 gap-3">
-              <label className="space-y-1 text-xs text-muted">
+              <label className="flex flex-col gap-1 text-xs text-muted">
                 Mode
                 <Select value={mode} onChange={(e) => { setMode(e.target.value as Mode); setStreak(0); }} data-testid="puzzle-mode">
                   <option value="learning">Learning — untimed, hints</option>
                   <option value="timed">Timed — {TIMED_SECONDS}s, one try</option>
                 </Select>
               </label>
-              <label className="space-y-1 text-xs text-muted">
+              <label className="flex flex-col gap-1 text-xs text-muted">
                 Theme
                 <Select value={theme} onChange={(e) => setTheme(e.target.value)} data-testid="puzzle-theme">
                   <option value="">Mixed</option>

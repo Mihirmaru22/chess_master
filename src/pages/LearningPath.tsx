@@ -99,7 +99,7 @@ export default function LearningPath() {
                   return (
                     <li key={l.id}>
                       {unlocked ? (
-                        <Link to={`/learn/${l.id}`} className="flex items-center gap-3 rounded-lg border border-line bg-surface-2 px-3 py-2.5 transition-colors hover:border-gold/50" data-testid={`lesson-${l.id}`}>
+                        <Link to={`/learn/${l.id}`} className="flex items-center gap-3 rounded-lg border border-line bg-surface-2 px-3 py-2.5 transition-colors hover:border-gold/50" data-testid={`lesson-${l.id}`} data-status={completed ? 'completed' : unlocked ? 'unlocked' : 'locked'}>
                           {inner}
                         </Link>
                       ) : (

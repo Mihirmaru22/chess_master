@@ -88,15 +88,15 @@ function Setup({ onStart }: { onStart: (c: Config) => void }) {
           <p className="mt-2 text-sm text-muted">{diff.description}</p>
           {c.difficulty === 'custom' && (
             <div className="mt-3 grid grid-cols-3 gap-3">
-              <label className="space-y-1 text-xs text-muted">
+              <label className="flex flex-col gap-1 text-xs text-muted">
                 Skill level (0–20)
                 <Input type="number" min={0} max={20} value={c.custom.skillLevel} onChange={(e) => setC({ ...c, custom: { ...c.custom, skillLevel: clamp(+e.target.value, 0, 20) } })} />
               </label>
-              <label className="space-y-1 text-xs text-muted">
+              <label className="flex flex-col gap-1 text-xs text-muted">
                 Depth (1–20)
                 <Input type="number" min={1} max={20} value={c.custom.depth} onChange={(e) => setC({ ...c, custom: { ...c.custom, depth: clamp(+e.target.value, 1, 20) } })} />
               </label>
-              <label className="space-y-1 text-xs text-muted">
+              <label className="flex flex-col gap-1 text-xs text-muted">
                 Max ms per move
                 <Input type="number" min={50} max={5000} step={50} value={c.custom.movetime} onChange={(e) => setC({ ...c, custom: { ...c.custom, movetime: clamp(+e.target.value, 50, 5000) } })} />
               </label>
@@ -104,7 +104,7 @@ function Setup({ onStart }: { onStart: (c: Config) => void }) {
           )}
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
-          <label className="space-y-1 text-sm text-muted">
+          <label className="flex flex-col gap-1 text-sm text-muted">
             Your colour
             <Select value={c.color} onChange={(e) => setC({ ...c, color: e.target.value as Config['color'] })} data-testid="play-color">
               <option value="w">White</option>
@@ -112,7 +112,7 @@ function Setup({ onStart }: { onStart: (c: Config) => void }) {
               <option value="random">Random</option>
             </Select>
           </label>
-          <label className="space-y-1 text-sm text-muted">
+          <label className="flex flex-col gap-1 text-sm text-muted">
             Time control
             <Select value={c.timeControl} onChange={(e) => setC({ ...c, timeControl: e.target.value as TimeControlId })} data-testid="play-time">
               <option value="unlimited">Unlimited (takebacks allowed)</option>

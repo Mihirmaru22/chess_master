@@ -56,9 +56,9 @@ export function Switch({ checked, onChange, label, id }: { checked: boolean; onC
       aria-checked={checked}
       aria-label={label}
       onClick={() => onChange(!checked)}
-      className={cn('relative h-6 w-11 shrink-0 rounded-full transition-colors', checked ? 'bg-gold' : 'bg-surface-3 border border-line-strong')}
+      className={cn('relative h-6 w-11 shrink-0 rounded-full transition-colors', checked ? 'bg-gold' : 'bg-surface-3 ring-1 ring-inset ring-line-strong')}
     >
-      <span className={cn('absolute top-0.5 size-5 rounded-full bg-fg shadow transition-transform', checked ? 'translate-x-5.5 bg-on-gold' : 'translate-x-0.5')} />
+      <span className={cn('absolute left-0 top-0.5 size-5 rounded-full bg-fg shadow transition-transform', checked ? 'translate-x-5.5 bg-on-gold' : 'translate-x-0.5')} />
     </button>
   );
 }

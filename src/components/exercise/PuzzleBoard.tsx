@@ -150,7 +150,7 @@ export function PuzzleBoard({
   const orientation = state.solverColor === 'w' ? 'white' : 'black';
 
   return (
-    <div className="grid gap-5 lg:grid-cols-[minmax(0,560px)_1fr]">
+    <div className="grid gap-5 lg:grid-cols-[minmax(0,560px)_1fr]" data-puzzle-id={puzzle.id}>
       <ChessBoard
         id={boardId}
         fen={shownFen}
