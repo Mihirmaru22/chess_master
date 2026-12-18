@@ -222,3 +222,53 @@ export function fenAfter(moves: readonly string[], ply = -1): string {
   for (let i = 0; i < n; i++) c.move(moves[i]!);
   return c.fen();
 }
+
+export interface BookMove {
+  san: string;
+  /** Named openings reached directly by this move (if any). */
+  names: string[];
+  /** Number of named lines in the bundled book that continue with this move. */
+  lines: number;
+}
+
+let continuationIndex: Promise<Map<string, Map<string, { names: Set<string>; lines: number }>>> | null = null;
+
+/**
+ * Build (once) an index EPD → next SAN moves from the bundled opening names.
+ * This is a catalogue of named lines — it carries NO popularity or results.
+ */
+function buildContinuations() {
+  if (!continuationIndex) {
+    continuationIndex = loadOpenings().then((list) => {
+      const idx = new Map<string, Map<string, { names: Set<string>; lines: number }>>();
+      for (const o of list) {
+        const c = new Chess();
+        const moves = o.moves.split(' ');
+        for (let i = 0; i < moves.length; i++) {
+          const epd = epdOf(c.fen());
+          let san: string;
+          try {
+            san = c.move(moves[i]!).san;
+          } catch {
+            break;
+          }
+          const m = idx.get(epd) ?? new Map();
+          const e = m.get(san) ?? { names: new Set<string>(), lines: 0 };
+          e.lines++;
+          if (i === moves.length - 1) e.names.add(o.name);
+          m.set(san, e);
+          idx.set(epd, m);
+        }
+      }
+      return idx;
+    });
+  }
+  return continuationIndex;
+}
+
+export async function bookContinuations(fen: string): Promise<BookMove[]> {
+  const idx = await buildContinuations();
+  const m = idx.get(epdOf(fen));
+  if (!m) return [];
+  return [...m.entries()].map(([san, e]) => ({ san, names: [...e.names], lines: e.lines })).sort((a, b) => b.lines - a.lines || a.san.localeCompare(b.san));
+}

@@ -1,7 +1,8 @@
 import { Chess } from 'chess.js';
 import { db } from '../db/schema';
 import type { GameAnalysisRow, GameAnalysisSummary, GameRecord } from '../db/types';
-import { GameState, hangingPieces, pvToSan, uciToSan } from '../chess/game';
+import { GameState, describeStatus, hangingPieces, pvToSan, uciToSan } from '../chess/game';
+import { checkFen, splitPgnGames } from '../chess/validation';
 import { getAnalysisEngine } from '../engine/service';
 import type { UciEngine } from '../engine/engine';
 import { toWhitePov, type Score } from '../engine/uci';
@@ -190,4 +191,84 @@ export async function deleteGame(id: number) {
     await db.gameAnalysis.where('gameId').equals(id).delete();
     await db.games.delete(id);
   });
+}
+
+export interface ImportResult {
+  imported: number[];
+  duplicates: number;
+  errors: string[];
+}
+
+const MAX_IMPORT_GAMES = 200;
+
+/**
+ * Import one or more PGN games. Every game is re-validated move by move with
+ * chess.js; headers are sanitised and stored as text only. If `username` is
+ * given, the user's colour is detected from the White/Black tags.
+ */
+export async function importPgnGames(text: string, opts: { username?: string; platform?: string } = {}): Promise<ImportResult> {
+  const parts = splitPgnGames(text).slice(0, MAX_IMPORT_GAMES);
+  const existing = await db.games.where('source').equals('import').toArray();
+  const keys = new Set(existing.map(importKey));
+  const out: ImportResult = { imported: [], duplicates: 0, errors: [] };
+  for (const [i, part] of parts.entries()) {
+    const parsed = GameState.fromPgn(part);
+    if (!parsed.ok) {
+      out.errors.push(`Game ${i + 1}: ${parsed.error}`);
+      continue;
+    }
+    const g = parsed.value;
+    const h = g.headers;
+    if (g.ply() === 0) {
+      out.errors.push(`Game ${i + 1}: no moves.`);
+      continue;
+    }
+    const user = opts.username?.trim().toLowerCase();
+    const userColor: 'w' | 'b' | null = user ? (h.White?.toLowerCase() === user ? 'w' : h.Black?.toLowerCase() === user ? 'b' : null) : null;
+    const tag = h.Result && ['1-0', '0-1', '1/2-1/2', '*'].includes(h.Result) ? (h.Result as GameRecord['result']) : g.result();
+    const outcome: GameRecord['outcome'] = !userColor ? 'n/a' : tag === '*' ? 'unfinished' : tag === '1/2-1/2' ? 'draw' : (tag === '1-0') === (userColor === 'w') ? 'win' : 'loss';
+    const date = parsePgnDate(h.UTCDate ?? h.Date);
+    const rec: Omit<GameRecord, 'id'> = {
+      pgn: g.pgn({ Result: tag }),
+      startFen: g.startFen,
+      moves: g.history(),
+      result: tag,
+      outcome,
+      termination: h.Termination ?? (g.isOver() ? describeStatus(g.status()) : tag === '*' ? 'Unfinished' : 'Decided'),
+      userColor,
+      opponent: userColor ? (userColor === 'w' ? h.Black : h.White) ?? 'Unknown' : `${h.White ?? '?'} vs ${h.Black ?? '?'}`,
+      timeControl: h.TimeControl ?? '-',
+      source: 'import',
+      startedAt: date ?? Date.now(),
+      completedAt: date ?? Date.now(),
+      analyzed: false,
+      ...(opts.platform ? { difficulty: opts.platform } : {}),
+    };
+    const key = importKey(rec);
+    if (keys.has(key)) {
+      out.duplicates++;
+      continue;
+    }
+    keys.add(key);
+    out.imported.push(await saveGame(rec));
+  }
+  return out;
+}
+
+function importKey(g: Pick<GameRecord, 'startFen' | 'moves' | 'opponent' | 'startedAt'>): string {
+  return `${g.startFen}|${g.moves.join(' ')}|${g.opponent}|${new Date(g.startedAt).toISOString().slice(0, 10)}`;
+}
+
+function parsePgnDate(d: string | undefined): number | null {
+  const m = d?.match(/^(\d{4})\.(\d{2})\.(\d{2})$/);
+  if (!m) return null;
+  const t = Date.UTC(+m[1]!, +m[2]! - 1, +m[3]!, 12);
+  return Number.isFinite(t) && t <= Date.now() + 86_400_000 ? t : null;
+}
+
+/** Create a game record from a single position (for analysis from a FEN). */
+export async function saveBookmarkedPosition(fen: string, title: string, note = '', source = 'manual') {
+  const res = checkFen(fen);
+  if (!res.ok) throw new Error(res.error);
+  return db.savedPositions.add({ fen: res.value, title: title.slice(0, 120) || 'Saved position', note: note.slice(0, 2000), source, createdAt: Date.now() });
 }
