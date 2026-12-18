@@ -1,0 +1,10 @@
+node_modules
+dist
+dev-dist
+public/stockfish
+test-results
+playwright-report
+*.log
+.DS_Store
+scripts/data-src/*.csv
+scripts/data-src/*.zst
