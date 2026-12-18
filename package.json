@@ -17,7 +17,8 @@
     "test:e2e": "playwright test",
     "data:openings": "node scripts/build-openings.mjs",
     "data:puzzles": "node scripts/build-puzzles.mjs",
-    "data:verify": "VERIFY=1 vitest run"
+    "data:verify": "VERIFY=1 vitest run",
+    "engine:ladder": "LADDER=1 vitest run"
   },
   "dependencies": {
     "@fontsource-variable/figtree": "^5.3.1",

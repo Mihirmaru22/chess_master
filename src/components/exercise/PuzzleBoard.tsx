@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Lightbulb, Eye, CheckCircle2, XCircle, RotateCcw } from 'lucide-react';
 import type { Puzzle } from '../../content/types';
 import { playPuzzleMove, puzzleHint, solutionSan, startPuzzle, uciOf, type PuzzleState } from '../../learning/puzzle';
@@ -36,6 +36,7 @@ export function PuzzleBoard({
   timeLimitSec,
   allowRetry = true,
   boardId = 'puzzle-board',
+  aside,
 }: {
   puzzle: Puzzle;
   onFinish: (o: PuzzleOutcome) => void;
@@ -43,6 +44,8 @@ export function PuzzleBoard({
   timeLimitSec?: number;
   allowRetry?: boolean;
   boardId?: string;
+  /** Extra content shown under the puzzle panel (e.g. page controls). */
+  aside?: ReactNode;
 }) {
   const initial = useMemo(() => startPuzzle(puzzle), [puzzle]);
   const [state, setState] = useState<PuzzleState>(initial);
@@ -229,6 +232,7 @@ export function PuzzleBoard({
             </a>
           </p>
         )}
+        {aside}
       </div>
     </div>
   );

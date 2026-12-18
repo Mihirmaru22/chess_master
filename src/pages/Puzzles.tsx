@@ -59,65 +59,67 @@ function Trainer({ all }: { all: Puzzle[] }) {
 
   const themeOptions = useMemo(() => PUZZLE_THEMES.filter((t) => all.some((p) => p.themes.includes(t.id))), [all]);
 
-  return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,560px)_1fr]">
-      <div>
-        {puzzle ? (
-          <PuzzleBoard key={`${puzzle.id}:${seq}`} puzzle={puzzle} onFinish={onFinish} timeLimitSec={mode === 'timed' ? TIMED_SECONDS : undefined} allowRetry={mode === 'learning'} />
-        ) : (
-          <Card>
-            <EmptyState icon={<PuzzleIcon />} title="No puzzle for this filter">Choose another theme.</EmptyState>
-          </Card>
-        )}
-      </div>
-      <div className="space-y-4">
-        <Card>
-          <CardBody className="space-y-4">
-            <div className="grid grid-cols-2 gap-3">
-              <label className="flex flex-col gap-1 text-xs text-muted">
-                Mode
-                <Select value={mode} onChange={(e) => { setMode(e.target.value as Mode); setStreak(0); }} data-testid="puzzle-mode">
-                  <option value="learning">Learning — untimed, hints</option>
-                  <option value="timed">Timed — {TIMED_SECONDS}s, one try</option>
-                </Select>
-              </label>
-              <label className="flex flex-col gap-1 text-xs text-muted">
-                Theme
-                <Select value={theme} onChange={(e) => setTheme(e.target.value)} data-testid="puzzle-theme">
-                  <option value="">Mixed</option>
-                  {themeOptions.map((t) => (
-                    <option key={t.id} value={t.id}>
-                      {t.label}
-                    </option>
-                  ))}
-                </Select>
-              </label>
+  const controls = (
+    <div className="space-y-4">
+      <Card>
+        <CardBody className="space-y-4">
+          <div className="grid grid-cols-2 gap-3">
+            <label className="flex flex-col gap-1 text-xs text-muted">
+              Mode
+              <Select value={mode} onChange={(e) => { setMode(e.target.value as Mode); setStreak(0); }} data-testid="puzzle-mode">
+                <option value="learning">Learning — untimed, hints</option>
+                <option value="timed">Timed — {TIMED_SECONDS}s, one try</option>
+              </Select>
+            </label>
+            <label className="flex flex-col gap-1 text-xs text-muted">
+              Theme
+              <Select value={theme} onChange={(e) => setTheme(e.target.value)} data-testid="puzzle-theme">
+                <option value="">Mixed</option>
+                {themeOptions.map((t) => (
+                  <option key={t.id} value={t.id}>
+                    {t.label}
+                  </option>
+                ))}
+              </Select>
+            </label>
+          </div>
+          <p className="text-xs text-muted">
+            {mode === 'learning'
+              ? 'Take your time. A wrong move can be retried and hints are available, but only a clean solve (no mistakes, no hints) counts as solved for your puzzle rating.'
+              : 'One try, no hints, a clock per puzzle. Build a streak of correct solutions.'}
+          </p>
+          {mode === 'timed' && (
+            <div className="flex items-center gap-2 text-sm">
+              <Timer className="size-4 text-gold" /> Streak <span className="font-semibold tabular-nums" data-testid="timed-streak">{streak}</span>
             </div>
-            <p className="text-xs text-muted">
-              {mode === 'learning'
-                ? 'Take your time. A wrong move can be retried and hints are available, but only a clean solve (no mistakes, no hints) counts as solved for your puzzle rating.'
-                : 'One try, no hints, a clock per puzzle. Build a streak of correct solutions.'}
-            </p>
-            {mode === 'timed' && (
-              <div className="flex items-center gap-2 text-sm">
-                <Timer className="size-4 text-gold" /> Streak <span className="font-semibold tabular-nums" data-testid="timed-streak">{streak}</span>
-              </div>
-            )}
-          </CardBody>
+          )}
+        </CardBody>
+      </Card>
+      {done && (
+        <Card className="animate-fade p-5" data-testid="puzzle-done">
+          <p className={done.solved ? 'font-display text-xl text-ok' : 'font-display text-xl text-bad'}>{done.solved ? 'Solved' : 'Not solved — added to your review queue'}</p>
+          <p className="mt-1 text-sm text-muted">
+            Puzzle rating {Math.round(done.ratingBefore)} → <span className="text-fg tabular-nums">{Math.round(done.ratingAfter)}</span>
+            <span className="text-faint"> (internal training indicator, not an Elo)</span>
+          </p>
+          <Button variant="primary" className="mt-4" onClick={() => void next()} data-testid="puzzle-next">
+            Next puzzle <ArrowRight />
+          </Button>
         </Card>
-        {done && (
-          <Card className="animate-fade p-5" data-testid="puzzle-done">
-            <p className={done.solved ? 'font-display text-xl text-ok' : 'font-display text-xl text-bad'}>{done.solved ? 'Solved' : 'Not solved — added to your review queue'}</p>
-            <p className="mt-1 text-sm text-muted">
-              Puzzle rating {Math.round(done.ratingBefore)} → <span className="text-fg tabular-nums">{Math.round(done.ratingAfter)}</span>
-              <span className="text-faint"> (internal training indicator, not an Elo)</span>
-            </p>
-            <Button variant="primary" className="mt-4" onClick={() => void next()} data-testid="puzzle-next">
-              Next puzzle <ArrowRight />
-            </Button>
-          </Card>
-        )}
-      </div>
+      )}
+    </div>
+  );
+
+  return puzzle ? (
+    <PuzzleBoard key={`${puzzle.id}:${seq}`} puzzle={puzzle} onFinish={onFinish} timeLimitSec={mode === 'timed' ? TIMED_SECONDS : undefined} allowRetry={mode === 'learning'} aside={controls} />
+  ) : (
+    <div className="grid gap-6 lg:grid-cols-[minmax(0,560px)_1fr]">
+      <Card>
+        <EmptyState icon={<PuzzleIcon />} title="No puzzle for this filter">
+          Choose another theme.
+        </EmptyState>
+      </Card>
+      {controls}
     </div>
   );
 }
