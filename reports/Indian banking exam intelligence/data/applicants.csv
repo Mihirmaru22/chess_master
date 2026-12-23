@@ -1,0 +1,266 @@
+exam_id,cycle,cycle_year,scope,metric,variant,value,value_type,verification_label,source_url,last_verified,notes
+SBI_PO,2025-26,2025,All streams,registered,A,657850,at least,CONFLICT,https://www.bankersadda.com/6-lakh-57-thousand-candidates-applied-for-sbi-po-2025/,2026-12-23,"Derived from registration numbers. Conflicts with 8,29,325"
+SBI_PO,2025-26,2025,All streams,registered,B,829325,exact,CONFLICT,https://www.adda247.com/jobs/how-many-candidates-filled-application-form-for-sbi-po-2025/,2026-12-23,"Derived from registration numbers. Conflicts with 6,57,850+"
+SBI_PO,2024-25,2024,All streams,registered,1,839000,approximate,REPORTED-T3,https://www.bankersadda.com/how-many-candidates-have-applied-for-sbi-po-2024-25/,2026-12-23,Derived from registration numbers; not official
+SBI_PO,2023-24,2023,All streams,registered,1,1027000,approximate,REPORTED-T3,https://www.bankersadda.com/how-many-candidates-have-applied-for-sbi-po-2024-25/,2026-12-23,Derived from registration numbers; not official
+SBI_PO,2026-27,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+SBI_PO,2026-27,2026,All streams,shortlisted_for_mains,1,15802,exact,INFERRED,https://sbi.bank.in/webfiles/uploads/files_2627/08/SBIPO2026-Prelims-WTRESULT-15_columns.pdf,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_PO,2026-27,2026,All streams,shortlisted_for_interview,1,4367,exact,INFERRED,https://sbi.bank.in/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_PO,2025-26,2025,All streams,shortlisted_for_interview,1,1412,exact,INFERRED,https://sbi.bank.in/documents/77530/52947104/SBIPO2025-Main-WTRESULT-15+columns.pdf/40d26751-4e5a-cef0-4dee-6f621893a3c9,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_PO,2025-26,2025,All streams,selected,1,541,exact,INFERRED,https://sbi.bank.in/documents/77530/52947104/19122025-SBIPO-RESULT-2025-25-15-COL-FORMAT+%281%29.pdf/676b6ad1-999c-cc50-00e3-7e83ea16c5d6,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_PO,2024-25,2024,All streams,shortlisted_for_interview,1,875,exact,INFERRED,https://sbi.bank.in/documents/77530/52947104/SBIPO2024-Main-WTRESULT-15+columns.pdf/6689270d-d6d3-5d6c-1798-3844e7db6759,2026-12-23,"Counted by the researcher from roll numbers in the official PDF; SBI prints no total; far below 3 times the vacancies, may be a partial list"
+SBI_PO,2024-25,2024,All streams,selected,1,505,exact,INFERRED,https://sbi.bank.in/documents/77530/43947057/SBIPO-RESULT-2024-25-15-COL-FORMAT.pdf/d9e10a8d-278a-901e-fc64-e357f8a43b8d,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_PO,2023-24,2023,All streams,shortlisted_for_interview,1,5234,exact,INFERRED,https://sbi.bank.in/documents/77530/40748920/110120241124-SBIPO2023-Main-WTRESULT-15+columns.pdf/83511744-4d86-f1d2-a284-419a51131ca7,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_PO,2023-24,2023,All streams,selected,1,2006,exact,INFERRED,https://sbi.bank.in/documents/77530/36548767/190324-SBIPO-RESULT-2023-24-15-COL-FORMAT.pdf/95e6d6ab-834b-8198-48b9-17280ab8862f,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_PO,2022-23,2022,All streams,shortlisted_for_interview,1,5087,exact,INFERRED,https://sbi.bank.in/documents/77530/25386736/100323-SBIPO2022-Main-WTRESULT-15+columns.pdf/37221fdf-e2f1-b8ee-ff76-0482b935b90c,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_PO,2022-23,2022,All streams,selected,1,1675,exact,INFERRED,https://sbi.bank.in/documents/77530/36548767/180423-SBIPO-RESULT-2022-23-15-COL-FORMAT.pdf/6bf919da-a4b5-bd28-2c41-0d345cfe97b0,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_PO,2021-22,2021,All streams,shortlisted_for_interview,1,6250,exact,INFERRED,https://sbi.bank.in/documents/77530/11154687/25012022_SBIPO2021-Main-WTRESULT-15+columns_new.pdf/e8be0920-cbdf-5e91-e029-15ac45e985e2,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_PO,2021-22,2021,All streams,selected,1,2057,exact,INFERRED,https://sbi.bank.in/documents/77530/11154687/15032022_SBIPO-RESULT-2021-22-15-COL-FORMAT.pdf/c9c2d3ab-bada-5edd-3851-2afc2d0775fe,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_JA,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+SBI_JA,2026 backlog drive,2026,All streams,selected,1,1540,exact,INFERRED,https://sbi.bank.in/webfiles/uploads/files_2627/11/Junior_Associates-SPLDRIVE-2025-26-RESULT-15_FORMAT.pdf,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_JA,2025,2025,All streams,selected,1,5783,exact,INFERRED,https://sbi.bank.in/documents/77530/52947104/27022026_Junior+Associates-mains-2025-RESULT-15+FORMAT.pdf/e4e8f7b3-d429-a855-3000-142dfdb5295b,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_JA,2024,2024,All streams,selected,1,13455,exact,INFERRED,https://sbi.bank.in/documents/77530/52947104/Junior+Associates-mains-2024-RESULT-15+FORMAT.pdf/2be30817-a971-8bca-74ff-3f1274a37079,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_SCO_AM_SYSTEM,2024-25/15,2024,All streams,shortlisted_for_interview,1,2510,exact,INFERRED,https://sbi.bank.in/documents/77530/43947057/26122024_SCO_15_AM_RESULT-15+FORMAT.pdf/20ae82d5-3a2b-258d-ece7-a6c8d75a92b0,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_SCO_AM_SYSTEM,2024-25/15,2024,All streams,selected,1,798,exact,INFERRED,https://sbi.bank.in/documents/77530/43947057/SCO_15_AM_FINAL_RESULT-15+FORMAT.pdf/c07e3d98-a582-e753-8ca3-c71175f321b3,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_CBO,2025-26/18,2025,All streams,selected,1,1930,exact,INFERRED,https://sbi.bank.in/csfile/CBO_RESULT-2025-26_18-15-COLUMNS.pdf,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_CBO,2025-26/03,2025,All streams,shortlisted_for_interview,1,7522,exact,INFERRED,https://sbi.bank.in/documents/77530/52947104/cbo-2025-wtqual_SCREENED-15+FORMAT.pdf/c5e6a3f7-93d3-7a93-7b96-6650852a87d9,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_CBO,2025-26/03,2025,All streams,selected,1,2615,exact,INFERRED,https://sbi.bank.in/documents/77530/52947104/CBO_RESULT-2025-26-15-COLUMNS.pdf/2fff40d3-d71b-36ee-c8a1-065348043b7b,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+SBI_APPRENTICE,2026-27/07,2026,All streams,selected,1,6867,exact,INFERRED,https://sbi.bank.in/webfiles/uploads/files_2627/Apprentices-2026-RESULT-15-FORMAT.pdf,2026-12-23,Counted by the researcher from roll numbers in the official PDF; SBI prints no total
+IBPS_PO,2020-21 (IBPS year),2020,All streams,registered,1,678000,rounded,REPORTED-T3,https://www.shiksha.com/sarkari-exams/banking/articles/50-lakh-candidates-registered-for-various-ibps-exams-in-2020-21-comparatively-lower-than-2019-20-blogId-62325,2026-12-23,"IBPS reports by financial year. Published in lakh, rounded to two decimals"
+IBPS_PO,2020-21 (IBPS year),2020,All streams,appeared,1,475000,rounded,REPORTED-T3,https://www.shiksha.com/sarkari-exams/banking/articles/50-lakh-candidates-registered-for-various-ibps-exams-in-2020-21-comparatively-lower-than-2019-20-blogId-62325,2026-12-23,"IBPS reports by financial year. Published in lakh, rounded to two decimals"
+IBPS_PO,2021-22 (IBPS year),2021,All streams,registered,1,574000,rounded,VERIFIED-OFFICIAL,https://www.ibps.in/index.php/growth/,2026-12-23,"IBPS reports by financial year. Published in lakh, rounded to two decimals"
+IBPS_PO,2021-22 (IBPS year),2021,All streams,appeared,1,437000,rounded,VERIFIED-OFFICIAL,https://www.ibps.in/index.php/growth/,2026-12-23,"IBPS reports by financial year. Published in lakh, rounded to two decimals"
+IBPS_PO,2022-23 (IBPS year),2022,All streams,registered,1,652000,rounded,VERIFIED-OFFICIAL,https://www.ibps.in/index.php/growth/,2026-12-23,"IBPS reports by financial year. Published in lakh, rounded to two decimals"
+IBPS_PO,2022-23 (IBPS year),2022,All streams,appeared,1,461000,rounded,VERIFIED-OFFICIAL,https://www.ibps.in/index.php/growth/,2026-12-23,"IBPS reports by financial year. Published in lakh, rounded to two decimals"
+IBPS_PO,XIII,2023,All streams,registered,1,,,NOT-FOUND,,2026-12-23,The IBPS growth page stops at 2022-23
+IBPS_PO,XIV,2024,All streams,registered,1,,,NOT-FOUND,,2026-12-23,The IBPS growth page stops at 2022-23
+IBPS_PO,XV,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,The IBPS growth page stops at 2022-23
+IBPS_PO,XVI,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,The IBPS growth page stops at 2022-23
+IBPS_CSA,2021-22 (IBPS year),2021,All streams,registered,1,849000,rounded,VERIFIED-OFFICIAL,https://www.ibps.in/index.php/growth/,2026-12-23,"IBPS reports by financial year. Published in lakh, rounded to two decimals"
+IBPS_CSA,2021-22 (IBPS year),2021,All streams,appeared,1,594000,rounded,VERIFIED-OFFICIAL,https://www.ibps.in/index.php/growth/,2026-12-23,"IBPS reports by financial year. Published in lakh, rounded to two decimals"
+IBPS_CSA,2022-23 (IBPS year),2022,All streams,registered,1,659000,rounded,VERIFIED-OFFICIAL,https://www.ibps.in/index.php/growth/,2026-12-23,"IBPS reports by financial year. Published in lakh, rounded to two decimals"
+IBPS_CSA,2022-23 (IBPS year),2022,All streams,appeared,1,491000,rounded,VERIFIED-OFFICIAL,https://www.ibps.in/index.php/growth/,2026-12-23,"IBPS reports by financial year. Published in lakh, rounded to two decimals"
+IBPS_CSA,XIII,2023,All streams,registered,1,,,NOT-FOUND,,2026-12-23,The IBPS growth page stops at 2022-23
+IBPS_CSA,XIV,2024,All streams,registered,1,,,NOT-FOUND,,2026-12-23,The IBPS growth page stops at 2022-23
+IBPS_CSA,XV,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,The IBPS growth page stops at 2022-23
+IBPS_CSA,XVI,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,The IBPS growth page stops at 2022-23
+IBPS_SO_IT,X,2020,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+IBPS_SO_IT,XI,2021,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+IBPS_SO_IT,XII,2022,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+IBPS_SO_IT,XIII,2023,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+IBPS_SO_IT,XIV,2024,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+IBPS_SO_IT,XV,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+IBPS_SO_IT,XVI,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+RRB_SCALE1,XV,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No official count located for any RRB cycle
+RRB_OA,XV,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No official count located for any RRB cycle
+RRB_SCALE2_GBO,XV,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No official count located for any RRB cycle
+RRB_SCALE2_IT,XV,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No official count located for any RRB cycle
+RRB_SCALE3,XV,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No official count located for any RRB cycle
+RBI_GRADE_B_GENERAL,PY 2026,2026,Phase I,registered,A,114260,exact,CONFLICT,https://www.youtube.com/watch?v=X_MDSO9troI,2026-12-23,Video citing an RTI reply that was not seen
+RBI_GRADE_B_GENERAL,PY 2026,2026,Phase I,appeared,A,69915,exact,CONFLICT,https://www.youtube.com/watch?v=X_MDSO9troI,2026-12-23,Video citing an RTI reply that was not seen
+RBI_GRADE_B_GENERAL,PY 2026,2026,Phase I,registered,B,62000,approximate,CONFLICT,https://www.bankersadda.com/rbi-grade-b-2026-exam-for-60-posts-and-62k-applicants-check-selection-possibility/,2026-12-23,
+RBI_GRADE_B_GENERAL,PY 2025,2025,General stream,registered,1,107000,at least,REPORTED-T3,https://www.bankersadda.com/over-1-lakh-applications-received-for-rbi-grade-b-2025/,2026-12-23,
+RBI_GRADE_B_GENERAL,PY 2021,2021,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+RBI_GRADE_B_GENERAL,PY 2022,2022,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+RBI_GRADE_B_GENERAL,PY 2023,2023,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+RBI_GRADE_B_GENERAL,PY 2024,2024,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+RBI_ASSISTANT,PY 2025,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+RBI_GRADE_A_GENERAL,PY 2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,Applications open until 2026-12-24
+NABARD_GRADE_A,2022,2022,As reported; may be General only,registered,1,60806,exact,REPORTED-T3,https://edutap.in/nabard-grade-a/notification/expected-vacancy-and-past-trends/,2026-12-23,Not an official figure
+NABARD_GRADE_A,2022,2022,As reported; may be General only,appeared,1,35538,exact,REPORTED-T3,https://edutap.in/nabard-grade-a/notification/expected-vacancy-and-past-trends/,2026-12-23,Not an official figure
+NABARD_GRADE_A,2023,2023,As reported; may be General only,registered,A,74042,exact,CONFLICT,https://edutap.in/nabard-grade-a/notification/expected-vacancy-and-past-trends/,2026-12-23,Not an official figure
+NABARD_GRADE_A,2023,2023,As reported; may be General only,appeared,1,45113,exact,REPORTED-T3,https://edutap.in/nabard-grade-a/notification/expected-vacancy-and-past-trends/,2026-12-23,Not an official figure
+NABARD_GRADE_A,2024,2024,As reported; may be General only,registered,1,52920,exact,REPORTED-T3,https://edutap.in/nabard-grade-a/notification/expected-vacancy-and-past-trends/,2026-12-23,Not an official figure
+NABARD_GRADE_A,2024,2024,As reported; may be General only,appeared,1,34533,exact,REPORTED-T3,https://edutap.in/nabard-grade-a/notification/expected-vacancy-and-past-trends/,2026-12-23,Not an official figure
+NABARD_GRADE_A,2023,2023,As reported; may be General only,registered,B,88289,exact,CONFLICT,https://www.practicemock.com/blog/nabard-grade-a-result/,2026-12-23,"Same site puts General at 74,119"
+NABARD_GRADE_A,2021,2021,As reported; may be General only,registered,1,,,NOT-FOUND,,2026-12-23,
+NABARD_GRADE_A,2025,2025,As reported; may be General only,registered,1,,,NOT-FOUND,,2026-12-23,
+NABARD_GRADE_A,2026,2026,As reported; may be General only,registered,1,,,NOT-FOUND,,2026-12-23,
+NABARD_GRADE_B,2021,2021,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+NABARD_DA,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+SIDBI_GRADE_A,2024,2024,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+SIDBI_GRADE_A,2025,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+SIDBI_GRADE_A,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,
+SEBI_GRADE_A_IT,2025,2025,"IT stream, all categories",registered,1,20492,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/dec-2025/1765515579711.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_IT,2025,2025,"IT stream, OBC",registered,1,4886,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/dec-2025/1765515579711.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_IT,2025,2025,"IT stream, all categories",appeared,1,14799,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030707096.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2025,2025,"IT stream, OBC",appeared,1,3687,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030707096.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2025,2025,"IT stream, all categories",shortlisted_for_mains,1,2229,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030874343.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2025,2025,"IT stream, OBC",shortlisted_for_mains,1,528,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030874343.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2025,2025,"IT stream, all categories",appeared_mains,1,2061,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2025,2025,"IT stream, OBC",appeared_mains,1,490,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2025,2025,"IT stream, all categories",shortlisted_for_interview,1,74,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2025,2025,"IT stream, OBC",shortlisted_for_interview,1,15,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2025,2025,"IT stream, all categories",selected,1,22,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783940293086.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2025,2025,"IT stream, OBC",selected,1,5,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783940293086.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2024,2024,"IT stream, all categories",registered,1,11147,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2024/1721638172720.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_IT,2024,2024,"IT stream, OBC",registered,1,2671,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2024/1721638172720.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_IT,2024,2024,"IT stream, all categories",appeared,1,8522,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/aug-2024/1723117706260.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2024,2024,"IT stream, OBC",appeared,1,2193,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/aug-2024/1723117706260.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2024,2024,"IT stream, all categories",shortlisted_for_mains,1,563,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/aug-2024/1723117780624.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2024,2024,"IT stream, OBC",shortlisted_for_mains,1,131,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/aug-2024/1723117780624.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2024,2024,"IT stream, all categories",appeared_mains,1,499,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jan-2025/1736140385045.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2024,2024,"IT stream, OBC",appeared_mains,1,112,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jan-2025/1736140385045.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2024,2024,"IT stream, all categories",shortlisted_for_interview,1,77,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jan-2025/1736140447315.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2024,2024,"IT stream, OBC",shortlisted_for_interview,1,24,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jan-2025/1736140447315.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2024,2024,"IT stream, all categories",selected,1,24,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jan-2025/1736140470683.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2024,2024,"IT stream, OBC",selected,1,8,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jan-2025/1736140470683.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, all categories",registered,1,10534,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/aug-2022/1661150627002.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, OBC",registered,1,1944,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/aug-2022/1661150627002.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, all categories",appeared,1,5811,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2022/1667967400343.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, OBC",appeared,1,1318,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2022/1667967400343.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, all categories",shortlisted_for_mains,1,490,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2022/1667967436946.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, OBC",shortlisted_for_mains,1,104,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2022/1667967436946.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, all categories",appeared_mains,1,449,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2022/1667967647619.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, OBC",appeared_mains,1,99,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2022/1667967647619.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, all categories",shortlisted_for_interview,1,77,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2022/1667967678250.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, OBC",shortlisted_for_interview,1,,,NOT-FOUND,,2026-12-23,Not found in SEBI's published pages
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, all categories",selected,1,24,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2022/1667967746635.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jul 2022,2022,"IT stream, OBC",selected,1,5,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2022/1667967746635.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, all categories",registered,1,9597,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2022/1643967354308.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, OBC",registered,1,1630,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2022/1643967354308.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, all categories",appeared,1,5843,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/mar-2022/1646300703417.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, OBC",appeared,1,1158,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/mar-2022/1646300703417.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, all categories",shortlisted_for_mains,1,1079,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/mar-2022/1646301094526.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, OBC",shortlisted_for_mains,1,255,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/mar-2022/1646301094526.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, all categories",appeared_mains,1,840,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2022/1657536520177.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, OBC",appeared_mains,1,193,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2022/1657536520177.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, all categories",shortlisted_for_interview,1,2,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2022/1657536669869.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, OBC",shortlisted_for_interview,1,0,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2022/1657536669869.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, all categories",selected,1,2,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2022/1657536473720.pdf,2026-12-23,
+SEBI_GRADE_A_IT,Jan 2022,2022,"IT stream, OBC",selected,1,0,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2022/1657536473720.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2020,2020,"IT stream, all categories",registered,1,25016,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2020/1605765231077.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_IT,2020,2020,"IT stream, OBC",registered,1,4602,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2020/1605765231077.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_IT,2020,2020,"IT stream, all categories",appeared,1,11066,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2021/1612351815792.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2020,2020,"IT stream, OBC",appeared,1,2373,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2021/1612351815792.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2020,2020,"IT stream, all categories",shortlisted_for_mains,1,218,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2021/1612352456145.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2020,2020,"IT stream, OBC",shortlisted_for_mains,1,40,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2021/1612352456145.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2020,2020,"IT stream, all categories",appeared_mains,1,207,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2021/1626255474849.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2020,2020,"IT stream, OBC",appeared_mains,1,,,NOT-FOUND,,2026-12-23,Not found in SEBI's published pages
+SEBI_GRADE_A_IT,2020,2020,"IT stream, all categories",shortlisted_for_interview,1,54,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2021/1626255591142.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2020,2020,"IT stream, OBC",shortlisted_for_interview,1,21,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2021/1626255591142.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2020,2020,"IT stream, all categories",selected,1,20,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2021/1627453104606.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2020,2020,"IT stream, OBC",selected,1,8,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2021/1627453104606.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2018,2018,"IT stream, all categories",registered,1,,,NOT-FOUND,,2026-12-23,Not found in SEBI's published pages
+SEBI_GRADE_A_IT,2018,2018,"IT stream, OBC",registered,1,,,NOT-FOUND,,2026-12-23,Not found in SEBI's published pages
+SEBI_GRADE_A_IT,2018,2018,"IT stream, all categories",appeared,1,,,NOT-FOUND,,2026-12-23,Not found in SEBI's published pages
+SEBI_GRADE_A_IT,2018,2018,"IT stream, OBC",appeared,1,,,NOT-FOUND,,2026-12-23,Not found in SEBI's published pages
+SEBI_GRADE_A_IT,2018,2018,"IT stream, all categories",shortlisted_for_mains,1,61,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/dec-2018/1544001445025.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2018,2018,"IT stream, OBC",shortlisted_for_mains,1,17,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/dec-2018/1544001445025.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2018,2018,"IT stream, all categories",appeared_mains,1,,,NOT-FOUND,,2026-12-23,Not found in SEBI's published pages
+SEBI_GRADE_A_IT,2018,2018,"IT stream, OBC",appeared_mains,1,,,NOT-FOUND,,2026-12-23,Not found in SEBI's published pages
+SEBI_GRADE_A_IT,2018,2018,"IT stream, all categories",shortlisted_for_interview,1,6,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/apr-2019/1554375202228.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2018,2018,"IT stream, OBC",shortlisted_for_interview,1,0,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/apr-2019/1554375202228.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2018,2018,"IT stream, all categories",selected,1,4,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/apr-2019/1556103836344.pdf,2026-12-23,
+SEBI_GRADE_A_IT,2018,2018,"IT stream, OBC",selected,1,0,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/apr-2019/1556103836344.pdf,2026-12-23,
+SEBI_GRADE_A_GENERAL,2025,2025,"Stream, all categories",registered,1,47260,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/dec-2025/1765515579711.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_GENERAL,2025,2025,"Stream, all categories",appeared,1,29785,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030707096.pdf,2026-12-23,
+SEBI_GRADE_A_GENERAL,2025,2025,"Stream, all categories",shortlisted_for_mains,1,5625,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030874343.pdf,2026-12-23,
+SEBI_GRADE_A_GENERAL,2025,2025,"Stream, all categories",appeared_mains,1,5126,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_GENERAL,2025,2025,"Stream, all categories",shortlisted_for_interview,1,235,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_GENERAL,2025,2025,"Stream, all categories",selected,1,77,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783940293086.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,2025,2025,"Stream, all categories",registered,1,11382,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/dec-2025/1765515579711.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_LEGAL,2025,2025,"Stream, all categories",appeared,1,8106,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030707096.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,2025,2025,"Stream, all categories",shortlisted_for_mains,1,2321,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030874343.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,2025,2025,"Stream, all categories",appeared_mains,1,2059,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,2025,2025,"Stream, all categories",shortlisted_for_interview,1,65,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,2025,2025,"Stream, all categories",selected,1,20,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783940293086.pdf,2026-12-23,
+SEBI_GRADE_A_RESEARCH,2025,2025,"Stream, all categories",registered,1,1463,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/dec-2025/1765515579711.pdf,2026-12-23,Single-stream applications only; appeared count is higher because it includes two-stream applicants
+SEBI_GRADE_A_RESEARCH,2025,2025,"Stream, all categories",appeared,1,1524,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030707096.pdf,2026-12-23,
+SEBI_GRADE_A_RESEARCH,2025,2025,"Stream, all categories",shortlisted_for_mains,1,404,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030874343.pdf,2026-12-23,
+SEBI_GRADE_A_RESEARCH,2025,2025,"Stream, all categories",appeared_mains,1,370,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_RESEARCH,2025,2025,"Stream, all categories",shortlisted_for_interview,1,25,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_RESEARCH,2025,2025,"Stream, all categories",selected,1,8,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783940293086.pdf,2026-12-23,
+SEBI_GRADE_A_OL,2025,2025,"Stream, all categories",registered,1,630,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/dec-2025/1765515579711.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_OL,2025,2025,"Stream, all categories",appeared,1,445,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030707096.pdf,2026-12-23,
+SEBI_GRADE_A_OL,2025,2025,"Stream, all categories",shortlisted_for_mains,1,58,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030874343.pdf,2026-12-23,
+SEBI_GRADE_A_OL,2025,2025,"Stream, all categories",appeared_mains,1,55,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_OL,2025,2025,"Stream, all categories",shortlisted_for_interview,1,7,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_OL,2025,2025,"Stream, all categories",selected,1,3,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783940293086.pdf,2026-12-23,
+SEBI_GRADE_A_ELECTRICAL,2025,2025,"Stream, all categories",registered,1,893,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/dec-2025/1765515579711.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_ELECTRICAL,2025,2025,"Stream, all categories",appeared,1,542,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030707096.pdf,2026-12-23,
+SEBI_GRADE_A_ELECTRICAL,2025,2025,"Stream, all categories",shortlisted_for_mains,1,80,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030874343.pdf,2026-12-23,
+SEBI_GRADE_A_ELECTRICAL,2025,2025,"Stream, all categories",appeared_mains,1,75,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_ELECTRICAL,2025,2025,"Stream, all categories",shortlisted_for_interview,1,6,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_ELECTRICAL,2025,2025,"Stream, all categories",selected,1,2,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783940293086.pdf,2026-12-23,
+SEBI_GRADE_A_CIVIL,2025,2025,"Stream, all categories",registered,1,1552,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/dec-2025/1765515579711.pdf,2026-12-23,Single-stream applications only
+SEBI_GRADE_A_CIVIL,2025,2025,"Stream, all categories",appeared,1,972,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030707096.pdf,2026-12-23,
+SEBI_GRADE_A_CIVIL,2025,2025,"Stream, all categories",shortlisted_for_mains,1,80,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030874343.pdf,2026-12-23,
+SEBI_GRADE_A_CIVIL,2025,2025,"Stream, all categories",appeared_mains,1,77,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_CIVIL,2025,2025,"Stream, all categories",shortlisted_for_interview,1,9,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,
+SEBI_GRADE_A_CIVIL,2025,2025,"Stream, all categories",selected,1,3,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783940293086.pdf,2026-12-23,
+SEBI_GRADE_A,2025,2025,All streams,registered,1,86588,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/dec-2025/1765515579711.pdf,2026-12-23,Includes two-stream applicants
+SEBI_GRADE_A,2025,2025,All streams,appeared,1,56173,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030707096.pdf,2026-12-23,Includes two-stream applicants
+SEBI_GRADE_A,2025,2025,All streams,shortlisted_for_mains,1,10797,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2026/1770030874343.pdf,2026-12-23,Includes two-stream applicants
+SEBI_GRADE_A,2025,2025,All streams,appeared_mains,1,9823,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,Includes two-stream applicants
+SEBI_GRADE_A,2025,2025,All streams,shortlisted_for_interview,1,421,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783686190556.pdf,2026-12-23,Includes two-stream applicants
+SEBI_GRADE_A,2025,2025,All streams,selected,1,135,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2026/1783940293086.pdf,2026-12-23,Includes two-stream applicants
+SEBI_GRADE_A,2024,2024,All streams,registered,1,56997,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2024/1721638172720.pdf,2026-12-23,
+SEBI_GRADE_A_GENERAL,2024,2024,"Stream, all categories",registered,1,37004,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2024/1721638172720.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,2024,2024,"Stream, all categories",registered,1,5091,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2024/1721638172720.pdf,2026-12-23,
+SEBI_GRADE_A_RESEARCH,2024,2024,"Stream, all categories",registered,1,729,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2024/1721638172720.pdf,2026-12-23,
+SEBI_GRADE_A_OL,2024,2024,"Stream, all categories",registered,1,379,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2024/1721638172720.pdf,2026-12-23,
+SEBI_GRADE_A,Jan 2022,2022,All streams,registered,1,78085,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2022/1643967354308.pdf,2026-12-23,
+SEBI_GRADE_A_GENERAL,Jan 2022,2022,"Stream, all categories",registered,1,54511,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2022/1643967354308.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,Jan 2022,2022,"Stream, all categories",registered,1,10271,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2022/1643967354308.pdf,2026-12-23,
+SEBI_GRADE_A_RESEARCH,Jan 2022,2022,"Stream, all categories",registered,1,3017,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2022/1643967354308.pdf,2026-12-23,
+SEBI_GRADE_A_OL,Jan 2022,2022,"Stream, all categories",registered,1,689,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/feb-2022/1643967354308.pdf,2026-12-23,
+SEBI_GRADE_A,2020,2020,All streams,registered,1,139278,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2020/1605765231077.pdf,2026-12-23,
+SEBI_GRADE_A_GENERAL,2020,2020,"Stream, all categories",registered,1,88586,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2020/1605765231077.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,2020,2020,"Stream, all categories",registered,1,13950,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2020/1605765231077.pdf,2026-12-23,
+SEBI_GRADE_A_RESEARCH,2020,2020,"Stream, all categories",registered,1,3595,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2020/1605765231077.pdf,2026-12-23,
+SEBI_GRADE_A_OL,2020,2020,"Stream, all categories",registered,1,335,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2020/1605765231077.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,2023,2023,"Stream, all categories",registered,1,11053,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jul-2023/1689330131886.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,2023,2023,"Stream, all categories",appeared,1,7643,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/aug-2023/1692589574827.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,2023,2023,"Stream, all categories",shortlisted_for_mains,1,1434,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/aug-2023/1692589609915.pdf,2026-12-23,
+SEBI_GRADE_A_LEGAL,2023,2023,"Stream, all categories",appeared_mains,1,1302,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/nov-2023/1700655473457.pdf,2026-12-23,
+SEBI_YPP,2026,2026,"IT, all categories",selected,1,29,exact,VERIFIED-OFFICIAL,https://www.sebi.gov.in/sebi_data/careerfiles/jun-2026/1781600885662.pdf,2026-12-23,Shortlisted for engagement
+SBI_SCO_IT_EXPERIENCED,2026-27/31,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+SBI_CRE,2025-26/17,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+IBPS_SO_AFO,XVI,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+IBPS_SO_RAJBHASHA,XVI,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+IBPS_SO_LAW,XVI,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+IBPS_SO_HR,XVI,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+IBPS_SO_MARKETING,XVI,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+RRB_SCALE2_CA,XV,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+RRB_SCALE2_LAW,XV,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+RRB_SCALE2_TREASURY,XV,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+RRB_SCALE2_MARKETING,XV,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+RRB_SCALE2_AGRI,XV,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+RBI_GRADE_B_DEPR,PY 2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+RBI_GRADE_B_DSIM,PY 2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+RBI_LATERAL,04/2025-26,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+RBI_YP,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+RBI_JE,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+NABARD_CONTRACT,FSDD 2026-27,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+SIDBI_GRADE_B,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+OICL_AO,2026-27,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+NICL_AO,2026-27,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+NIACL_AO,2025,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+UIIC_AO,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+GICRE_AM,2024,2024,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+LIC_AAO,2025,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+ECGC_PO,2025-26,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+AIC_MT,2025,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+IFSCA_GRADE_A,2025,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+IRDAI_AM,2024,2024,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+PFRDA_GRADE_A,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+EXIM_MT,2026-27,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+IPPB_SO,2026 cyber,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+NHB_AM,2024,2024,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+NHB_DEPUTATION,2026-27,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+NABFID,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+IIFCL_AM,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+IDBI_JAM,2026-27,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+NPS_TRUST_AM,undated,,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+BOM_SCALE2,2026-27,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+CANARA_CONTRACT,2026-27,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+CRNSSBL_JO,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+BOB_IT,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+BOI_IT,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+UNION_IT,2025,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+CENTRAL_BANK_IT,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+PSB_IT,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+IOB_IT,2025,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+INDIAN_BANK_IT,2026,2026,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes
+PNB_SO,2025,2025,All streams,registered,1,,,NOT-FOUND,,2026-12-23,No applicant count found in the notes

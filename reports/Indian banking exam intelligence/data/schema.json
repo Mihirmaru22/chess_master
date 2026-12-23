@@ -1,0 +1,1041 @@
+{
+ "title": "Indian banking examination datasets",
+ "last_verified": "2026-12-23",
+ "encoding": "UTF-8",
+ "delimiter": ",",
+ "empty_value": "unknown or not applicable",
+ "date_format": "YYYY-MM-DD",
+ "verification_labels": {
+  "VERIFIED-OFFICIAL": "the official document was opened",
+  "REPORTED-T3": "secondary source, or official text seen only as a search extract",
+  "ANECDOTAL-T4": "forum or social post",
+  "RECONSTRUCTED": "memory-based paper analysis",
+  "INFERRED": "worked out from other facts; the reasoning is in notes",
+  "PROJECTION": "a forecast",
+  "CONFLICT": "sources disagree; one row per value",
+  "NOT-FOUND": "searched for and not found; the value is empty"
+ },
+ "files": {
+  "exams.csv": {
+   "description": "One row per exam, stream or post family.",
+   "rows": 87,
+   "primary_key": [
+    "exam_id"
+   ],
+   "columns": [
+    {
+     "name": "exam_id",
+     "type": "string",
+     "description": "Primary key. Upper case letters, digits and underscores.",
+     "required": true
+    },
+    {
+     "name": "parent_exam_id",
+     "type": "string",
+     "description": "Umbrella record that holds shared dates, structure or totals. Empty when there is none.",
+     "foreign_key": "exams.exam_id"
+    },
+    {
+     "name": "organisation",
+     "type": "string",
+     "description": "Recruiting organisation.",
+     "required": true
+    },
+    {
+     "name": "exam_name",
+     "type": "string",
+     "description": "Name of the recruitment.",
+     "required": true
+    },
+    {
+     "name": "post",
+     "type": "string",
+     "description": "Post or grade.",
+     "required": true
+    },
+    {
+     "name": "regularity",
+     "type": "string",
+     "description": "How often it has run. Describes the past; it is not a forecast."
+    },
+    {
+     "name": "employment_type",
+     "type": "string",
+     "description": "Permanent, contract, apprenticeship and so on, in the words of the notes."
+    },
+    {
+     "name": "stages",
+     "type": "string",
+     "description": "Selection stages in order, separated by semicolons."
+    },
+    {
+     "name": "merit_formula",
+     "type": "string",
+     "description": "How the final list is ranked. Empty when not stated."
+    },
+    {
+     "name": "official_page",
+     "type": "string",
+     "description": "Official recruitment page or notice. Empty when the notes recorded none."
+    },
+    {
+     "name": "stability_class",
+     "type": "string",
+     "description": "A stable, B changes each cycle, C changes with policy.",
+     "enum": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "name": "verification_label",
+     "type": "string",
+     "description": "Evidence label. Never upgrade it without opening the official document.",
+     "enum": [
+      "VERIFIED-OFFICIAL",
+      "REPORTED-T3",
+      "ANECDOTAL-T4",
+      "RECONSTRUCTED",
+      "INFERRED",
+      "PROJECTION",
+      "CONFLICT",
+      "NOT-FOUND"
+     ],
+     "required": true
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "description": "Page or PDF the value came from. Empty for NOT-FOUND rows and where the notes recorded no URL; the notes column then says so."
+    },
+    {
+     "name": "last_verified",
+     "type": "date",
+     "description": "Date on which the row was last checked against its source.",
+     "required": true
+    },
+    {
+     "name": "notes",
+     "type": "string",
+     "description": "Conditions, caveats and second sources."
+    }
+   ]
+  },
+  "eligibility.csv": {
+   "description": "Eligibility rules for one exam and cycle.",
+   "rows": 91,
+   "primary_key": [
+    "exam_id",
+    "cycle"
+   ],
+   "columns": [
+    {
+     "name": "exam_id",
+     "type": "string",
+     "description": "Exam key, the same in every file.",
+     "required": true,
+     "foreign_key": "exams.exam_id"
+    },
+    {
+     "name": "cycle",
+     "type": "string",
+     "description": "Recruitment cycle as the organisation or the notes name it (2025-26, XVI, PY 2026, Jul 2022).",
+     "required": true
+    },
+    {
+     "name": "degree_rule",
+     "type": "string",
+     "description": "Degree requirement, condensed."
+    },
+    {
+     "name": "branch_rule",
+     "type": "string",
+     "description": "Branch or subject limits."
+    },
+    {
+     "name": "min_percent",
+     "type": "number",
+     "description": "Minimum percentage for unreserved and OBC candidates.",
+     "min": 0,
+     "max": 100
+    },
+    {
+     "name": "degree_by_date",
+     "type": "date",
+     "description": "Date by which the degree or result must be complete."
+    },
+    {
+     "name": "age_min",
+     "type": "integer",
+     "description": "Minimum age."
+    },
+    {
+     "name": "age_max",
+     "type": "integer",
+     "description": "Maximum age before relaxation."
+    },
+    {
+     "name": "age_reference_date",
+     "type": "date",
+     "description": "Date on which age is counted."
+    },
+    {
+     "name": "obc_age_relaxation_years",
+     "type": "integer",
+     "description": "Extra years for OBC (non-creamy layer)."
+    },
+    {
+     "name": "attempts_ur",
+     "type": "string",
+     "description": "Attempt limit, unreserved."
+    },
+    {
+     "name": "attempts_obc",
+     "type": "string",
+     "description": "Attempt limit, OBC."
+    },
+    {
+     "name": "experience_rule",
+     "type": "string",
+     "description": "Experience needed."
+    },
+    {
+     "name": "language_rule",
+     "type": "string",
+     "description": "Language condition."
+    },
+    {
+     "name": "fee_obc_inr",
+     "type": "number",
+     "description": "Application fee for an OBC candidate, in rupees. Notes say whether tax is extra."
+    },
+    {
+     "name": "verification_label",
+     "type": "string",
+     "description": "Evidence label. Never upgrade it without opening the official document.",
+     "enum": [
+      "VERIFIED-OFFICIAL",
+      "REPORTED-T3",
+      "ANECDOTAL-T4",
+      "RECONSTRUCTED",
+      "INFERRED",
+      "PROJECTION",
+      "CONFLICT",
+      "NOT-FOUND"
+     ],
+     "required": true
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "description": "Page or PDF the value came from. Empty for NOT-FOUND rows and where the notes recorded no URL; the notes column then says so."
+    },
+    {
+     "name": "last_verified",
+     "type": "date",
+     "description": "Date on which the row was last checked against its source.",
+     "required": true
+    },
+    {
+     "name": "notes",
+     "type": "string",
+     "description": "Conditions, caveats and second sources."
+    }
+   ]
+  },
+  "exam_stages.csv": {
+   "description": "One row per paper or section, by cycle.",
+   "rows": 536,
+   "primary_key": [
+    "exam_id",
+    "cycle",
+    "row_no"
+   ],
+   "columns": [
+    {
+     "name": "exam_id",
+     "type": "string",
+     "description": "Exam key, the same in every file.",
+     "required": true,
+     "foreign_key": "exams.exam_id"
+    },
+    {
+     "name": "cycle",
+     "type": "string",
+     "description": "Recruitment cycle as the organisation or the notes name it (2025-26, XVI, PY 2026, Jul 2022).",
+     "required": true
+    },
+    {
+     "name": "row_no",
+     "type": "integer",
+     "description": "Order inside the cycle.",
+     "required": true
+    },
+    {
+     "name": "stage",
+     "type": "string",
+     "description": "Stage name.",
+     "required": true
+    },
+    {
+     "name": "section",
+     "type": "string",
+     "description": "Paper or section."
+    },
+    {
+     "name": "questions",
+     "type": "number",
+     "description": "Number of questions."
+    },
+    {
+     "name": "marks",
+     "type": "number",
+     "description": "Maximum marks."
+    },
+    {
+     "name": "minutes",
+     "type": "number",
+     "description": "Time allowed."
+    },
+    {
+     "name": "negative_marking",
+     "type": "string",
+     "description": "Penalty rule. Empty when not recorded, which does not mean none."
+    },
+    {
+     "name": "role",
+     "type": "string",
+     "description": "What the row does in selection.",
+     "enum": [
+      "Screening",
+      "Merit",
+      "Qualifying",
+      "Mandatory, not scored",
+      "Unclear"
+     ]
+    },
+    {
+     "name": "verification_label",
+     "type": "string",
+     "description": "Evidence label. Never upgrade it without opening the official document.",
+     "enum": [
+      "VERIFIED-OFFICIAL",
+      "REPORTED-T3",
+      "ANECDOTAL-T4",
+      "RECONSTRUCTED",
+      "INFERRED",
+      "PROJECTION",
+      "CONFLICT",
+      "NOT-FOUND"
+     ],
+     "required": true
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "description": "Page or PDF the value came from. Empty for NOT-FOUND rows and where the notes recorded no URL; the notes column then says so."
+    },
+    {
+     "name": "last_verified",
+     "type": "date",
+     "description": "Date on which the row was last checked against its source.",
+     "required": true
+    },
+    {
+     "name": "notes",
+     "type": "string",
+     "description": "Conditions, caveats and second sources."
+    }
+   ]
+  },
+  "vacancies.csv": {
+   "description": "Posts by exam, cycle, region and version of the notice.",
+   "rows": 404,
+   "primary_key": [
+    "exam_id",
+    "cycle",
+    "region",
+    "version"
+   ],
+   "columns": [
+    {
+     "name": "exam_id",
+     "type": "string",
+     "description": "Exam key, the same in every file.",
+     "required": true,
+     "foreign_key": "exams.exam_id"
+    },
+    {
+     "name": "cycle",
+     "type": "string",
+     "description": "Recruitment cycle as the organisation or the notes name it (2025-26, XVI, PY 2026, Jul 2022).",
+     "required": true
+    },
+    {
+     "name": "cycle_year",
+     "type": "integer",
+     "description": "Year used for sorting: the notification year, or the year in the organisation's own cycle name."
+    },
+    {
+     "name": "region",
+     "type": "string",
+     "description": "All India, or the State, circle or office.",
+     "required": true
+    },
+    {
+     "name": "version",
+     "type": "string",
+     "description": "only, notification, update 1, latest, A or B for conflicting values, and similar.",
+     "required": true
+    },
+    {
+     "name": "version_date",
+     "type": "date",
+     "description": "Date of that version."
+    },
+    {
+     "name": "total",
+     "type": "integer",
+     "description": "Total posts."
+    },
+    {
+     "name": "ur",
+     "type": "integer",
+     "description": "Posts for UR."
+    },
+    {
+     "name": "obc",
+     "type": "integer",
+     "description": "Posts for OBC."
+    },
+    {
+     "name": "ews",
+     "type": "integer",
+     "description": "Posts for EWS."
+    },
+    {
+     "name": "sc",
+     "type": "integer",
+     "description": "Posts for SC."
+    },
+    {
+     "name": "st",
+     "type": "integer",
+     "description": "Posts for ST."
+    },
+    {
+     "name": "backlog_total",
+     "type": "integer",
+     "description": "Backlog posts."
+    },
+    {
+     "name": "backlog_obc",
+     "type": "integer",
+     "description": "Backlog posts for OBC."
+    },
+    {
+     "name": "category_split_includes_backlog",
+     "type": "string",
+     "description": "Whether the category columns include backlog."
+    },
+    {
+     "name": "verification_label",
+     "type": "string",
+     "description": "Evidence label. Never upgrade it without opening the official document.",
+     "enum": [
+      "VERIFIED-OFFICIAL",
+      "REPORTED-T3",
+      "ANECDOTAL-T4",
+      "RECONSTRUCTED",
+      "INFERRED",
+      "PROJECTION",
+      "CONFLICT",
+      "NOT-FOUND"
+     ],
+     "required": true
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "description": "Page or PDF the value came from. Empty for NOT-FOUND rows and where the notes recorded no URL; the notes column then says so."
+    },
+    {
+     "name": "last_verified",
+     "type": "date",
+     "description": "Date on which the row was last checked against its source.",
+     "required": true
+    },
+    {
+     "name": "notes",
+     "type": "string",
+     "description": "Conditions, caveats and second sources."
+    }
+   ]
+  },
+  "cutoffs.csv": {
+   "description": "One mark per row.",
+   "rows": 895,
+   "primary_key": [
+    "exam_id",
+    "cycle",
+    "region",
+    "stage",
+    "section",
+    "category",
+    "measure",
+    "variant",
+    "max_marks"
+   ],
+   "columns": [
+    {
+     "name": "exam_id",
+     "type": "string",
+     "description": "Exam key, the same in every file.",
+     "required": true,
+     "foreign_key": "exams.exam_id"
+    },
+    {
+     "name": "cycle",
+     "type": "string",
+     "description": "Recruitment cycle as the organisation or the notes name it (2025-26, XVI, PY 2026, Jul 2022).",
+     "required": true
+    },
+    {
+     "name": "cycle_year",
+     "type": "integer",
+     "description": "Year used for sorting: the notification year, or the year in the organisation's own cycle name."
+    },
+    {
+     "name": "region",
+     "type": "string",
+     "description": "All India, or the State, circle or office.",
+     "required": true
+    },
+    {
+     "name": "stage",
+     "type": "string",
+     "description": "Stage the mark belongs to.",
+     "required": true
+    },
+    {
+     "name": "section",
+     "type": "string",
+     "description": "Overall, or the section or paper.",
+     "required": true
+    },
+    {
+     "name": "category",
+     "type": "string",
+     "description": "Reservation category.",
+     "enum": [
+      "UR",
+      "OBC",
+      "EWS",
+      "SC",
+      "ST"
+     ],
+     "required": true
+    },
+    {
+     "name": "measure",
+     "type": "string",
+     "description": "cutoff is a competitive mark; minimum qualifying is a fixed bar.",
+     "enum": [
+      "cutoff",
+      "minimum qualifying"
+     ],
+     "required": true
+    },
+    {
+     "name": "variant",
+     "type": "string",
+     "description": "1 normally; A, B, C for conflicting values; first allotment or reserve list for later lists.",
+     "required": true
+    },
+    {
+     "name": "marks",
+     "type": "number",
+     "description": "The mark. Empty with NOT-FOUND, or where nobody qualified (see notes)."
+    },
+    {
+     "name": "max_marks",
+     "type": "number",
+     "description": "Marks out of. Empty when the notes did not record it."
+    },
+    {
+     "name": "pattern_group",
+     "type": "string",
+     "description": "Compare marks across years only inside one group and the same section.",
+     "required": true
+    },
+    {
+     "name": "verification_label",
+     "type": "string",
+     "description": "Evidence label. Never upgrade it without opening the official document.",
+     "enum": [
+      "VERIFIED-OFFICIAL",
+      "REPORTED-T3",
+      "ANECDOTAL-T4",
+      "RECONSTRUCTED",
+      "INFERRED",
+      "PROJECTION",
+      "CONFLICT",
+      "NOT-FOUND"
+     ],
+     "required": true
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "description": "Page or PDF the value came from. Empty for NOT-FOUND rows and where the notes recorded no URL; the notes column then says so."
+    },
+    {
+     "name": "last_verified",
+     "type": "date",
+     "description": "Date on which the row was last checked against its source.",
+     "required": true
+    },
+    {
+     "name": "notes",
+     "type": "string",
+     "description": "Conditions, caveats and second sources."
+    }
+   ]
+  },
+  "applicants.csv": {
+   "description": "Applicants and the selection funnel.",
+   "rows": 265,
+   "primary_key": [
+    "exam_id",
+    "cycle",
+    "scope",
+    "metric",
+    "variant"
+   ],
+   "columns": [
+    {
+     "name": "exam_id",
+     "type": "string",
+     "description": "Exam key, the same in every file.",
+     "required": true,
+     "foreign_key": "exams.exam_id"
+    },
+    {
+     "name": "cycle",
+     "type": "string",
+     "description": "Recruitment cycle as the organisation or the notes name it (2025-26, XVI, PY 2026, Jul 2022).",
+     "required": true
+    },
+    {
+     "name": "cycle_year",
+     "type": "integer",
+     "description": "Year used for sorting: the notification year, or the year in the organisation's own cycle name."
+    },
+    {
+     "name": "scope",
+     "type": "string",
+     "description": "Who is counted.",
+     "required": true
+    },
+    {
+     "name": "metric",
+     "type": "string",
+     "description": "Stage of the funnel.",
+     "enum": [
+      "registered",
+      "appeared",
+      "shortlisted_for_mains",
+      "appeared_mains",
+      "shortlisted_for_interview",
+      "selected"
+     ],
+     "required": true
+    },
+    {
+     "name": "variant",
+     "type": "string",
+     "description": "1 normally; A, B for conflicting values.",
+     "required": true
+    },
+    {
+     "name": "value",
+     "type": "integer",
+     "description": "Number of people."
+    },
+    {
+     "name": "value_type",
+     "type": "string",
+     "description": "exact, approximate, or a bound."
+    },
+    {
+     "name": "verification_label",
+     "type": "string",
+     "description": "Evidence label. Never upgrade it without opening the official document.",
+     "enum": [
+      "VERIFIED-OFFICIAL",
+      "REPORTED-T3",
+      "ANECDOTAL-T4",
+      "RECONSTRUCTED",
+      "INFERRED",
+      "PROJECTION",
+      "CONFLICT",
+      "NOT-FOUND"
+     ],
+     "required": true
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "description": "Page or PDF the value came from. Empty for NOT-FOUND rows and where the notes recorded no URL; the notes column then says so."
+    },
+    {
+     "name": "last_verified",
+     "type": "date",
+     "description": "Date on which the row was last checked against its source.",
+     "required": true
+    },
+    {
+     "name": "notes",
+     "type": "string",
+     "description": "Conditions, caveats and second sources."
+    }
+   ]
+  },
+  "calendar_events.csv": {
+   "description": "Dates by exam and cycle.",
+   "rows": 563,
+   "primary_key": [
+    "exam_id",
+    "cycle",
+    "event_type",
+    "part"
+   ],
+   "columns": [
+    {
+     "name": "exam_id",
+     "type": "string",
+     "description": "Exam key, the same in every file.",
+     "required": true,
+     "foreign_key": "exams.exam_id"
+    },
+    {
+     "name": "cycle",
+     "type": "string",
+     "description": "Recruitment cycle as the organisation or the notes name it (2025-26, XVI, PY 2026, Jul 2022).",
+     "required": true
+    },
+    {
+     "name": "event_type",
+     "type": "string",
+     "description": "Kind of event.",
+     "required": true,
+     "enum": [
+      "notification",
+      "application_window",
+      "application_close",
+      "prelims",
+      "prelims_result",
+      "mains",
+      "mains_result",
+      "exam",
+      "psychometric_test",
+      "personality_test",
+      "interview",
+      "call_letter",
+      "score_release",
+      "reserve_list",
+      "cutoff_release",
+      "process_closed",
+      "final_result"
+     ]
+    },
+    {
+     "name": "part",
+     "type": "string",
+     "description": "Paper, session, extension or conflicting version. 1 when there is only one.",
+     "required": true
+    },
+    {
+     "name": "date_basis",
+     "type": "string",
+     "description": "reported_as_held for dates given as fact; scheduled for dates known only from a notice or calendar.",
+     "enum": [
+      "reported_as_held",
+      "scheduled"
+     ]
+    },
+    {
+     "name": "start_date",
+     "type": "date",
+     "description": "Full date. Empty when only a month or year is known."
+    },
+    {
+     "name": "end_date",
+     "type": "date",
+     "description": "Last day of a window or multi-day event."
+    },
+    {
+     "name": "period",
+     "type": "string",
+     "description": "YYYY-MM or YYYY of the start.",
+     "pattern": "\\d{4}(-\\d{2})?"
+    },
+    {
+     "name": "period_end",
+     "type": "string",
+     "description": "YYYY-MM or YYYY of the end.",
+     "pattern": "\\d{4}(-\\d{2})?"
+    },
+    {
+     "name": "date_precision",
+     "type": "string",
+     "description": "How exact the date is.",
+     "enum": [
+      "day",
+      "month",
+      "year",
+      "unknown"
+     ],
+     "required": true
+    },
+    {
+     "name": "status",
+     "type": "string",
+     "description": "confirmed: fixed by an official notice for a cycle in progress; historical: past; tentative: not fixed.",
+     "enum": [
+      "confirmed",
+      "historical",
+      "tentative"
+     ],
+     "required": true
+    },
+    {
+     "name": "verification_label",
+     "type": "string",
+     "description": "Evidence label. Never upgrade it without opening the official document.",
+     "enum": [
+      "VERIFIED-OFFICIAL",
+      "REPORTED-T3",
+      "ANECDOTAL-T4",
+      "RECONSTRUCTED",
+      "INFERRED",
+      "PROJECTION",
+      "CONFLICT",
+      "NOT-FOUND"
+     ],
+     "required": true
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "description": "Page or PDF the value came from. Empty for NOT-FOUND rows and where the notes recorded no URL; the notes column then says so."
+    },
+    {
+     "name": "last_verified",
+     "type": "date",
+     "description": "Date on which the row was last checked against its source.",
+     "required": true
+    },
+    {
+     "name": "notes",
+     "type": "string",
+     "description": "Conditions, caveats and second sources."
+    }
+   ]
+  },
+  "salary.csv": {
+   "description": "Pay figures. Never compare across money_type.",
+   "rows": 274,
+   "primary_key": [
+    "exam_id",
+    "item"
+   ],
+   "columns": [
+    {
+     "name": "exam_id",
+     "type": "string",
+     "description": "Exam key, the same in every file.",
+     "required": true,
+     "foreign_key": "exams.exam_id"
+    },
+    {
+     "name": "item",
+     "type": "string",
+     "description": "What the figure is.",
+     "required": true
+    },
+    {
+     "name": "money_type",
+     "type": "string",
+     "description": "basic pay, gross monthly pay, in-hand pay or cost to company.",
+     "enum": [
+      "basic",
+      "gross",
+      "in-hand",
+      "CTC"
+     ],
+     "required": true
+    },
+    {
+     "name": "amount_inr",
+     "type": "number",
+     "description": "Amount in rupees, or the lower end of a range."
+    },
+    {
+     "name": "amount_high_inr",
+     "type": "number",
+     "description": "Upper end of a range."
+    },
+    {
+     "name": "period",
+     "type": "string",
+     "description": "Period the amount covers.",
+     "enum": [
+      "month",
+      "year"
+     ],
+     "required": true
+    },
+    {
+     "name": "city",
+     "type": "string",
+     "description": "City or place type. Empty when not stated."
+    },
+    {
+     "name": "as_of_date",
+     "type": "string",
+     "description": "YYYY-MM-DD, YYYY-MM or YYYY of the figure.",
+     "pattern": "\\d{4}(-\\d{2}(-\\d{2})?)?"
+    },
+    {
+     "name": "basis",
+     "type": "string",
+     "description": "Pay scale or basis."
+    },
+    {
+     "name": "assumptions",
+     "type": "string",
+     "description": "What is included, left out or assumed."
+    },
+    {
+     "name": "verification_label",
+     "type": "string",
+     "description": "Evidence label. Never upgrade it without opening the official document.",
+     "enum": [
+      "VERIFIED-OFFICIAL",
+      "REPORTED-T3",
+      "ANECDOTAL-T4",
+      "RECONSTRUCTED",
+      "INFERRED",
+      "PROJECTION",
+      "CONFLICT",
+      "NOT-FOUND"
+     ],
+     "required": true
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "description": "Page or PDF the value came from. Empty for NOT-FOUND rows and where the notes recorded no URL; the notes column then says so."
+    },
+    {
+     "name": "last_verified",
+     "type": "date",
+     "description": "Date on which the row was last checked against its source.",
+     "required": true
+    },
+    {
+     "name": "notes",
+     "type": "string",
+     "description": "Conditions, caveats and second sources."
+    }
+   ]
+  },
+  "topic_exam_matrix.csv": {
+   "description": "81 topic or section rows by 13 exams, 1,053 cells.",
+   "rows": 1053,
+   "primary_key": [
+    "section",
+    "topic",
+    "exam_id"
+   ],
+   "columns": [
+    {
+     "name": "section",
+     "type": "string",
+     "description": "Subject area.",
+     "required": true
+    },
+    {
+     "name": "topic",
+     "type": "string",
+     "description": "Topic, or the row that says whether the section exists.",
+     "required": true
+    },
+    {
+     "name": "row_type",
+     "type": "string",
+     "description": "section for the seven presence rows, topic for the rest.",
+     "enum": [
+      "section",
+      "topic"
+     ],
+     "required": true
+    },
+    {
+     "name": "exam_id",
+     "type": "string",
+     "description": "Exam key, the same in every file.",
+     "required": true,
+     "foreign_key": "exams.exam_id"
+    },
+    {
+     "name": "status",
+     "type": "string",
+     "description": "official: named in an official document that was opened; official_extract: official text seen only as a search extract; reconstructed: in at least one memory-based analysis; unverified: no evidence either way; not_in_exam: no such paper or part.",
+     "enum": [
+      "official",
+      "official_extract",
+      "reconstructed",
+      "unverified",
+      "not_in_exam"
+     ],
+     "required": true
+    },
+    {
+     "name": "verification_label",
+     "type": "string",
+     "description": "Evidence label. Never upgrade it without opening the official document.",
+     "enum": [
+      "VERIFIED-OFFICIAL",
+      "REPORTED-T3",
+      "ANECDOTAL-T4",
+      "RECONSTRUCTED",
+      "INFERRED",
+      "PROJECTION",
+      "CONFLICT",
+      "NOT-FOUND"
+     ],
+     "required": true
+    },
+    {
+     "name": "source_url",
+     "type": "string",
+     "description": "Page or PDF the value came from. Empty for NOT-FOUND rows and where the notes recorded no URL; the notes column then says so."
+    },
+    {
+     "name": "last_verified",
+     "type": "date",
+     "description": "Date on which the row was last checked against its source.",
+     "required": true
+    },
+    {
+     "name": "notes",
+     "type": "string",
+     "description": "Conditions, caveats and second sources."
+    }
+   ]
+  }
+ }
+}
