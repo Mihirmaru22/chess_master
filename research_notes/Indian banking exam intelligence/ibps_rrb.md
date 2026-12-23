@@ -166,7 +166,7 @@ RECONSTRUCTED topic distribution (coaching memory-based; sites differ even for t
 Difficulty and "good attempts" (RECONSTRUCTED, not cutoffs): prelims 2026 easy to moderate/moderate, 52 to 65; prelims 2024 easy to moderate, 55 to 63; prelims 2022 moderate; mains 2026 moderate, 104 to 116 for shift 1 (one shift-2 claim of 128 to 148 is an outlier). prelims 2023 (5 Aug, shift 1) easy to moderate, 53 to 61; prelims 2021 (1 Aug, shift 1) moderate, 54 to 62.
 
 ### Salary (pointer only; salary is a separate research topic)
-Basic pay: Rs 48,480 start, scale to Rs 76,320 (REPORTED-T3, [W18](https://scoreclever.com/blog/exam-guides/banking/ibps-rrb-salary)). In-hand claims range Rs 55,000 to 77,000 with no stated city or DA rate: CONFLICT, do not use as fact. The notification gives no pay figure. VERIFIED-OFFICIAL absence [S1].
+Basic pay: Rs 48,480 start, scale to Rs 85,920 (REPORTED-T3 for RRBs; this is the bank Scale I settlement scale, see salary.md sections 1 and 4). CORRECTED 2026-12-23: a coaching site gives a maximum of Rs 76,320 ([W18](https://scoreclever.com/blog/exam-guides/banking/ibps-rrb-salary)), which does not match that scale. In-hand claims range Rs 55,000 to 77,000 with no stated city or DA rate: CONFLICT, do not use as fact. The notification gives no pay figure. VERIFIED-OFFICIAL absence [S1].
 
 ### Inferences
 - Gujarat's UR prelims cutoff fell from the mid-50s (2021-2023) to 29-45 (2024-2026). Vacancies rose from 50-100 to 263-600 and sectional timing arrived in 2025, but Gujarat had only 70 posts in 2024 when the cutoff was lowest, so vacancy numbers alone do not explain it.
