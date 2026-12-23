@@ -127,7 +127,7 @@ Official wording: NOT-FOUND. RECONSTRUCTED: not attempted.
 ### Pay and job summary
 
 - Pay: NOT-FOUND for this round. INFERRED: it probably uses the newer insurer scale seen at NICL and UIIC in 2026 (basic ₹82,485), to be confirmed on 2026-12-29.
-- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for the posts covered there. Neither covers this organisation; its duties were not researched.
+- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for other posts. [Section 7 of the salary document](SALARY_COMPARISON.md#7-all-posts-relevant-to-an-it-graduate-by-basis-of-the-figure) lists advertised pay for organisations in this file where the notes have it. This organisation's duties were not researched.
 
 ### Conflicts
 
@@ -198,7 +198,7 @@ Official wording: NOT-FOUND. RECONSTRUCTED: not attempted. The technical section
 
 - 2026-27: basic ₹82,485 in the scale 82,485-1,56,745; about ₹1,14,000 a month gross in metros. [NC8](https://www.comerc.in/recruitment/nicl-ao-recruitment-2026/) In-hand and CTC: NOT-FOUND. REPORTED-T3
 - 2024-25, older scale: basic ₹50,925 and about ₹90,000 a month gross. [NC3](https://nationalinsurance.nic.co.in/sites/default/files/2025-06/NICL%20AO%20Recruitment%20Advertisment%202024-25%20%28Final%29.pdf) † DA rate not seen for either. REPORTED-T3 †
-- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for the posts covered there. Neither covers this organisation; its duties were not researched.
+- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for other posts. [Section 7 of the salary document](SALARY_COMPARISON.md#7-all-posts-relevant-to-an-it-graduate-by-basis-of-the-figure) lists advertised pay for organisations in this file where the notes have it. This organisation's duties were not researched.
 
 ### Conflicts
 
@@ -271,7 +271,7 @@ Online exam to interview, 75:25. Structure and merit: REPORTED-T3 - [NI4](https:
 ### Pay and job summary
 
 - 2025, older scale: basic ₹50,925; about ₹90,000 a month gross in metros. [NI8](https://www.aubsp.com/niacl-recruitment/) In-hand and CTC: NOT-FOUND. REPORTED-T3
-- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for the posts covered there. Neither covers this organisation; its duties were not researched.
+- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for other posts. [Section 7 of the salary document](SALARY_COMPARISON.md#7-all-posts-relevant-to-an-it-graduate-by-basis-of-the-figure) lists advertised pay for organisations in this file where the notes have it. This organisation's duties were not researched.
 
 ### Conflicts
 
@@ -338,7 +338,7 @@ Official wording: NOT-FOUND. RECONSTRUCTED: not attempted.
 ### Pay and job summary
 
 - 2026: basic ₹82,485; about ₹1,10,000 a month in metros, basis not stated. [UI5](https://brollyexamprep.com/government-exams/insurance/uiic-ao/) In-hand and CTC: NOT-FOUND. REPORTED-T3
-- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for the posts covered there. Neither covers this organisation; its duties were not researched.
+- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for other posts. [Section 7 of the salary document](SALARY_COMPARISON.md#7-all-posts-relevant-to-an-it-graduate-by-basis-of-the-figure) lists advertised pay for organisations in this file where the notes have it. This organisation's duties were not researched.
 
 ### Conflicts
 
@@ -403,7 +403,7 @@ Official wording: NOT-FOUND. RECONSTRUCTED: not attempted.
 ### Pay and job summary
 
 - 2024, older scale: basic ₹50,925; about ₹85,000 a month gross. [GI2](https://www.resultbharat.com/GIC-Scale-I-2024_25.html) In-hand and CTC: NOT-FOUND. REPORTED-T3
-- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for the posts covered there. Neither covers this organisation; its duties were not researched.
+- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for other posts. [Section 7 of the salary document](SALARY_COMPARISON.md#7-all-posts-relevant-to-an-it-graduate-by-basis-of-the-figure) lists advertised pay for organisations in this file where the notes have it. This organisation's duties were not researched.
 
 ### Conflicts
 
@@ -472,7 +472,7 @@ Official wording: NOT-FOUND. RECONSTRUCTED: not attempted.
 ### Pay and job summary
 
 - 2025: basic ₹88,635; about ₹1,26,000 a month in an A-class city, basis not stated. [LI7](https://www.cmaknowledge.in/2025/08/lic-aao-generalist-notification-2025-full-official-details-application-guide.html) In-hand and CTC: NOT-FOUND. REPORTED-T3
-- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for the posts covered there. Neither covers this organisation; its duties were not researched.
+- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for other posts. [Section 7 of the salary document](SALARY_COMPARISON.md#7-all-posts-relevant-to-an-it-graduate-by-basis-of-the-figure) lists advertised pay for organisations in this file where the notes have it. This organisation's duties were not researched.
 
 ### Conflicts
 
@@ -539,7 +539,7 @@ Official wording: NOT-FOUND. RECONSTRUCTED: not attempted.
 
 - Pay scale 88635-4385(14)-150025-4750(4)-169025; the first figure is the starting basic a month. [EC1](https://main.ecgc.in/english/wp-content/themes/pcwebecgc/images/pcECGPagePDF/careerwithecgc/Detailed%20Advertisement%20for%20Recruitment%20of%20Probationary%20officers%20FY%202025-26.pdf) † Gross, in-hand and CTC: NOT-FOUND. REPORTED-T3 †
 - **Bond:** selected candidates sign a bond equal to three months' salary. [EC1](https://main.ecgc.in/english/wp-content/themes/pcwebecgc/images/pcECGPagePDF/careerwithecgc/Detailed%20Advertisement%20for%20Recruitment%20of%20Probationary%20officers%20FY%202025-26.pdf) †. REPORTED-T3 †
-- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for the posts covered there. Neither covers this organisation; its duties were not researched.
+- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for other posts. [Section 7 of the salary document](SALARY_COMPARISON.md#7-all-posts-relevant-to-an-it-graduate-by-basis-of-the-figure) lists advertised pay for organisations in this file where the notes have it. This organisation's duties were not researched.
 
 ### Conflicts
 
@@ -615,7 +615,7 @@ Phase II to interview, 85:15. The overall minimum is 40%. Structure and merit: R
 ### Pay and job summary
 
 - Basic ₹62,500 a month; gross usually quoted at about ₹1,80,000 a month **including the employer pension contribution**, which is not paid in cash. [IF4](https://edutap.in/ifsca-grade-a/) In-hand and CTC: NOT-FOUND. REPORTED-T3
-- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for the posts covered there. Neither covers this organisation; its duties were not researched.
+- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for other posts. [Section 7 of the salary document](SALARY_COMPARISON.md#7-all-posts-relevant-to-an-it-graduate-by-basis-of-the-figure) lists advertised pay for organisations in this file where the notes have it. This organisation's duties were not researched.
 
 ### Conflicts
 
@@ -684,7 +684,7 @@ Official wording: NOT-FOUND. RECONSTRUCTED: not attempted.
 ### Pay and job summary
 
 - 2024: basic ₹44,500; about ₹1,46,000 a month gross. [IR1](https://irdai.gov.in/documents/37343/366120/%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+-+%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%95+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%95+%E0%A4%AD%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80+2024+_+Notification+-+Assistant+Manager+Recruitment+2024.pdf/406da4a0-f2d7-16c8-228a-4870e280a44c?version=2.2&t=1724302079930&download=true) † In-hand and CTC: NOT-FOUND. INFERRED: gross figures from regulators usually include the employer pension contribution, so do not compare them with insurer figures. REPORTED-T3 †
-- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for the posts covered there. Neither covers this organisation; its duties were not researched.
+- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for other posts. [Section 7 of the salary document](SALARY_COMPARISON.md#7-all-posts-relevant-to-an-it-graduate-by-basis-of-the-figure) lists advertised pay for organisations in this file where the notes have it. This organisation's duties were not researched.
 
 ### Conflicts
 
@@ -754,7 +754,7 @@ NOT-FOUND as a formula. The paper structure above is read from the published cut
 ### Pay and job summary
 
 - 2026: basic ₹62,500; about ₹2,05,000 a month gross **including the employer pension contribution**, which is not paid in cash. [PF1](https://pfrda.org.in/documents/33652/212847/Recruitment+of+Officer+Grade+A+%28Assistant+Manager%29-2026.pdf) † In-hand and CTC: NOT-FOUND. REPORTED-T3 †
-- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for the posts covered there. Neither covers this organisation; its duties were not researched.
+- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for other posts. [Section 7 of the salary document](SALARY_COMPARISON.md#7-all-posts-relevant-to-an-it-graduate-by-basis-of-the-figure) lists advertised pay for organisations in this file where the notes have it. This organisation's duties were not researched.
 
 ### Conflicts
 
@@ -824,7 +824,7 @@ Official wording: NOT-FOUND. RECONSTRUCTED: not attempted.
 
 - **Stipend, not salary:** ₹65,000 a month for one year, then Deputy Manager (JM-I). [EX2](https://www.eximbankindia.in/themes/custom/exim/pdf/careers/Direct-Recruitment-Drive-Advertisement-2025-26-%28MT-DM-CM%29.pdf) † Pay as Deputy Manager: NOT-FOUND. REPORTED-T3 †
 - **Bond:** ₹3 lakh, covering training and five years' service. The source is the 2025-26 advertisement, so check the 2026 terms. [EX2](https://www.eximbankindia.in/themes/custom/exim/pdf/careers/Direct-Recruitment-Drive-Advertisement-2025-26-%28MT-DM-CM%29.pdf) †. REPORTED-T3 †
-- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for the posts covered there. Neither covers this organisation; its duties were not researched.
+- See [SALARY_COMPARISON.md](SALARY_COMPARISON.md) and [JOB_RESPONSIBILITIES.md](JOB_RESPONSIBILITIES.md) for other posts. [Section 7 of the salary document](SALARY_COMPARISON.md#7-all-posts-relevant-to-an-it-graduate-by-basis-of-the-figure) lists advertised pay for organisations in this file where the notes have it. This organisation's duties were not researched.
 
 ### Conflicts
 
