@@ -1,6 +1,6 @@
 # Data files: how to load and update them
 
-Nine CSV files hold the facts behind the reports in the parent folder. `schema.json` describes every file, column, type, allowed value and key. All rows were last checked on 2026-12-23.
+Eleven CSV files hold the facts behind the reports in the parent folder. `schema.json` describes every file, column, type, allowed value and key. Rows were last checked on 2026-12-23, except nine SEBI rows in `exam_stages.csv` checked on 2026-12-24.
 
 | File | One row is | Rows | Key |
 |---|---|---|---|
@@ -13,8 +13,10 @@ Nine CSV files hold the facts behind the reports in the parent folder. `schema.j
 | `calendar_events.csv` | Dates by exam and cycle | 563 | `exam_id`, `cycle`, `event_type`, `part` |
 | `salary.csv` | Pay figures | 274 | `exam_id`, `item` |
 | `topic_exam_matrix.csv` | 81 topic or section rows by 13 exams, 1,053 cells | 1,053 | `section`, `topic`, `exam_id` |
+| `topic_time_estimates.csv` | Study-hour estimates for one topic, block, test or paper | 73 | `section`, `topic` |
+| `sources.csv` | One distinct source URL | 874 | `source_id` |
 
-A tenth file, `topic_time_estimates.csv`, belongs to the syllabus and time-estimate work. It is maintained separately and is not described in `schema.json`.
+The last two files have no `exam_id`. Join `sources.csv` to the others on `url` = `source_url`.
 
 ## Read these rules before using a number
 
@@ -26,6 +28,8 @@ A tenth file, `topic_time_estimates.csv`, belongs to the syllabus and time-estim
 6. **`calendar_events.status` has three values.** `confirmed` is a date fixed by an official notice for a cycle in progress, `historical` is past, and `tentative` is anything not fixed. A confirmed date can still carry `REPORTED-T3` if the official text was seen only as an extract.
 7. **`parent_exam_id` in `exams.csv` points to an umbrella record** (SEBI Grade A, NABARD Grade A, SIDBI Grade A). Shared dates, totals and structure sit on the parent. If a stream has no row in a file, look up its parent.
 8. **`topic_exam_matrix.csv` has 1,053 cells:** 81 rows by 13 exams. Seven rows only say whether a section exists (`row_type` = `section`); 74 are topics. `unverified` does not mean absent. `source_url` gives the exam's main document for the cell, or the first of several analyses.
+9. **`topic_time_estimates.csv` holds estimates only.** Every row is `INFERRED`. `sound_` columns assume Class 12 mathematics and aptitude practice; `weak_` columns assume a restart from the basics. Do not add mastery hours to exam-ready hours without saying so. Totals in the report were rounded after adding, so sums of these rows can differ by a few hours.
+10. **`sources.csv` labels the source, not every claim from it.** `evidence` separates official pages that were opened from those seen only as search extracts.
 
 ## Load
 
@@ -53,7 +57,7 @@ import pandas as pd
 cutoffs = pd.read_csv("cutoffs.csv", dtype=str, keep_default_na=False)
 ```
 
-In a database, load `exams.csv` first. Every other file has a foreign key to `exams.exam_id`.
+In a database, load `exams.csv` first. Every other file has a foreign key to `exams.exam_id`, except `sources.csv` and `topic_time_estimates.csv`, which stand alone. Do not make `source_url` a strict foreign key: some rows have no link.
 
 ## Update
 
@@ -63,7 +67,7 @@ In a database, load `exams.csv` first. Every other file has a foreign key to `ex
 4. **Move dates forward by rule:** `tentative` to `confirmed` when an official notice fixes the date, then to `historical` once the date has passed. The full procedure is in [RECRUITMENT_CALENDAR.md](../RECRUITMENT_CALENDAR.md).
 5. **Raise a label only after opening the official document.** Lowering a label needs a note.
 6. **Start a new `pattern_group`** whenever questions, marks, sections or timing change.
-7. **Check before saving:** header order as in `schema.json`; keys unique; every `exam_id` present in `exams.csv`; dates valid; numbers plain, with no commas or currency signs; labels and other listed columns inside their allowed values. Then update the row counts in `schema.json`.
+7. **Check before saving:** header order as in `schema.json`; keys unique; every `exam_id` present in `exams.csv`; every `source_url` present in `sources.csv`; dates valid; numbers plain, with no commas or currency signs; labels and other listed columns inside their allowed values. Then update the row counts in `schema.json`.
 
 ## Known limits
 

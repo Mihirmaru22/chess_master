@@ -1036,6 +1036,398 @@
      "description": "Conditions, caveats and second sources."
     }
    ]
+  },
+  "sources.csv": {
+   "description": "Source register. One row per distinct URL. Holds no exam_id; join on url = source_url.",
+   "rows": 874,
+   "primary_key": [
+    "source_id"
+   ],
+   "columns": [
+    {
+     "name": "source_id",
+     "type": "string",
+     "description": "Register number. Give a new source the next free number; never reuse one.",
+     "required": true,
+     "pattern": "SRC-\\d{4}"
+    },
+    {
+     "name": "claim",
+     "type": "string",
+     "description": "What the source supports, shortened. For a link cited only inline, the section that uses it.",
+     "required": true
+    },
+    {
+     "name": "title",
+     "type": "string",
+     "description": "Title as recorded. \"title not captured\" means the notes recorded none; the words of the address follow.",
+     "required": true
+    },
+    {
+     "name": "url",
+     "type": "string",
+     "description": "Address of the document or page. Unique.",
+     "required": true
+    },
+    {
+     "name": "organisation",
+     "type": "string",
+     "description": "Publisher.",
+     "required": true
+    },
+    {
+     "name": "publication_date",
+     "type": "string",
+     "description": "YYYY-MM-DD, YYYY-MM or YYYY where known; otherwise the wording of the notes. Empty when not recorded."
+    },
+    {
+     "name": "recruitment_year",
+     "type": "string",
+     "description": "Cycle or year the source covers. Several values are separated by \"; \"."
+    },
+    {
+     "name": "date_accessed",
+     "type": "date",
+     "description": "Date of the research round in which the source was used.",
+     "required": true
+    },
+    {
+     "name": "verification_label",
+     "type": "string",
+     "description": "Evidence label of the source. A single claim may carry a lower one.",
+     "required": true,
+     "enum": [
+      "VERIFIED-OFFICIAL",
+      "REPORTED-T3",
+      "ANECDOTAL-T4",
+      "RECONSTRUCTED",
+      "INFERRED",
+      "PROJECTION",
+      "CONFLICT",
+      "NOT-FOUND"
+     ]
+    },
+    {
+     "name": "conflict",
+     "type": "string",
+     "description": "Disagreement or caveat recorded for the source."
+    },
+    {
+     "name": "source_type",
+     "type": "string",
+     "description": "official: published on the site of the recruiting body, a government body or a court; secondary: any other site.",
+     "required": true,
+     "enum": [
+      "official",
+      "secondary"
+     ]
+    },
+    {
+     "name": "evidence",
+     "type": "string",
+     "description": "How the source was read.",
+     "required": true,
+     "enum": [
+      "document opened",
+      "official page seen only as a search extract",
+      "read through search results",
+      "copy of an official document on another site"
+     ]
+    },
+    {
+     "name": "used_in",
+     "type": "string",
+     "description": "Notes, documents and datasets that cite it, separated by \"; \".",
+     "required": true
+    }
+   ]
+  },
+  "topic_time_estimates.csv": {
+   "description": "Study-hour estimates by topic for a sound and a weak base. Holds no exam_id.",
+   "rows": 73,
+   "primary_key": [
+    "section",
+    "topic"
+   ],
+   "columns": [
+    {
+     "name": "section",
+     "type": "string",
+     "description": "Subject area. It does not always match section in topic_exam_matrix.csv.",
+     "required": true
+    },
+    {
+     "name": "topic",
+     "type": "string",
+     "description": "Topic, block, piece of writing, test or paper.",
+     "required": true
+    },
+    {
+     "name": "estimate_type",
+     "type": "string",
+     "description": "topic: formula-based; block: direct estimate; writing: pieces by minutes; mock: tests with review; paper: coarse estimate for a whole paper.",
+     "required": true,
+     "enum": [
+      "topic",
+      "block",
+      "writing",
+      "mock",
+      "paper"
+     ]
+    },
+    {
+     "name": "topic_class",
+     "type": "string",
+     "description": "Working class used to set practice volume.",
+     "enum": [
+      "Foundation",
+      "Intermediate",
+      "Advanced"
+     ]
+    },
+    {
+     "name": "difficulty_range",
+     "type": "string",
+     "description": "Range of question difficulty."
+    },
+    {
+     "name": "complexity",
+     "type": "string",
+     "description": "Complexity of the topic.",
+     "enum": [
+      "simple",
+      "medium",
+      "complex"
+     ]
+    },
+    {
+     "name": "exam_weight",
+     "type": "string",
+     "description": "Weight in the exams studied.",
+     "enum": [
+      "low",
+      "medium",
+      "high"
+     ]
+    },
+    {
+     "name": "prerequisite",
+     "type": "string",
+     "description": "What to know first."
+    },
+    {
+     "name": "required_accuracy",
+     "type": "string",
+     "description": "Working target, not a cutoff."
+    },
+    {
+     "name": "seconds_per_question_prelims",
+     "type": "string",
+     "description": "Target pace, or a range for awareness blocks.",
+     "pattern": "\\d+(-\\d+)?"
+    },
+    {
+     "name": "seconds_per_question_mains",
+     "type": "integer",
+     "description": "Target pace in mains, or in SEBI Phase II for IT topics.",
+     "min": 0
+    },
+    {
+     "name": "sound_treated_as",
+     "type": "string",
+     "description": "How the sound-base case treats the topic.",
+     "required": true,
+     "enum": [
+      "Revision",
+      "New depth",
+      "Same for both bases"
+     ]
+    },
+    {
+     "name": "sound_concept_h_min",
+     "type": "number",
+     "description": "Concept hours, sound base (Class 12 mathematics and aptitude practice), lower end.",
+     "min": 0
+    },
+    {
+     "name": "sound_concept_h_max",
+     "type": "number",
+     "description": "Concept hours, sound base (Class 12 mathematics and aptitude practice), upper end.",
+     "min": 0
+    },
+    {
+     "name": "sound_practice_questions",
+     "type": "integer",
+     "description": "Practice questions, sound base (Class 12 mathematics and aptitude practice).",
+     "min": 0
+    },
+    {
+     "name": "sound_practice_h_min",
+     "type": "number",
+     "description": "Practice hours, sound base (Class 12 mathematics and aptitude practice), lower end.",
+     "min": 0
+    },
+    {
+     "name": "sound_practice_h_max",
+     "type": "number",
+     "description": "Practice hours, sound base (Class 12 mathematics and aptitude practice), upper end.",
+     "min": 0
+    },
+    {
+     "name": "sound_learning_h_min",
+     "type": "number",
+     "description": "Learning hours: concept plus practice, sound base (Class 12 mathematics and aptitude practice), lower end.",
+     "min": 0
+    },
+    {
+     "name": "sound_learning_h_max",
+     "type": "number",
+     "description": "Learning hours: concept plus practice, sound base (Class 12 mathematics and aptitude practice), upper end.",
+     "min": 0
+    },
+    {
+     "name": "sound_exam_ready_h_min",
+     "type": "number",
+     "description": "Exam-ready hours: learning plus revision, sound base (Class 12 mathematics and aptitude practice), lower end.",
+     "min": 0,
+     "required": true
+    },
+    {
+     "name": "sound_exam_ready_h_max",
+     "type": "number",
+     "description": "Exam-ready hours: learning plus revision, sound base (Class 12 mathematics and aptitude practice), upper end.",
+     "min": 0,
+     "required": true
+    },
+    {
+     "name": "weak_concept_h_min",
+     "type": "number",
+     "description": "Concept hours, weak base (starting again from foundations), lower end.",
+     "min": 0
+    },
+    {
+     "name": "weak_concept_h_max",
+     "type": "number",
+     "description": "Concept hours, weak base (starting again from foundations), upper end.",
+     "min": 0
+    },
+    {
+     "name": "weak_practice_questions",
+     "type": "integer",
+     "description": "Practice questions, weak base (starting again from foundations).",
+     "min": 0
+    },
+    {
+     "name": "weak_practice_h_min",
+     "type": "number",
+     "description": "Practice hours, weak base (starting again from foundations), lower end. Empty where the document prints none.",
+     "min": 0
+    },
+    {
+     "name": "weak_practice_h_max",
+     "type": "number",
+     "description": "Practice hours, weak base (starting again from foundations), upper end. Empty where the document prints none.",
+     "min": 0
+    },
+    {
+     "name": "weak_learning_h_min",
+     "type": "number",
+     "description": "Learning hours: concept plus practice, weak base (starting again from foundations), lower end.",
+     "min": 0
+    },
+    {
+     "name": "weak_learning_h_max",
+     "type": "number",
+     "description": "Learning hours: concept plus practice, weak base (starting again from foundations), upper end.",
+     "min": 0
+    },
+    {
+     "name": "weak_exam_ready_h_min",
+     "type": "number",
+     "description": "Exam-ready hours: learning plus revision, weak base (starting again from foundations), lower end.",
+     "min": 0,
+     "required": true
+    },
+    {
+     "name": "weak_exam_ready_h_max",
+     "type": "number",
+     "description": "Exam-ready hours: learning plus revision, weak base (starting again from foundations), upper end.",
+     "min": 0,
+     "required": true
+    },
+    {
+     "name": "revision_class",
+     "type": "string",
+     "description": "Revision plan: A light, B medium, C heavy.",
+     "enum": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "name": "revision_h_min",
+     "type": "number",
+     "description": "Revision hours in the plan, same for both bases, lower end.",
+     "min": 0
+    },
+    {
+     "name": "revision_h_max",
+     "type": "number",
+     "description": "Revision hours in the plan, same for both bases, upper end.",
+     "min": 0
+    },
+    {
+     "name": "mastery_extra_questions_min",
+     "type": "integer",
+     "description": "Extra questions for mastery, never included above, lower end.",
+     "min": 0
+    },
+    {
+     "name": "mastery_extra_questions_max",
+     "type": "integer",
+     "description": "Extra questions for mastery, never included above, upper end.",
+     "min": 0
+    },
+    {
+     "name": "mastery_extra_h_min",
+     "type": "number",
+     "description": "Extra hours for mastery, never included above, lower end.",
+     "min": 0
+    },
+    {
+     "name": "mastery_extra_h_max",
+     "type": "number",
+     "description": "Extra hours for mastery, never included above, upper end.",
+     "min": 0
+    },
+    {
+     "name": "verification_label",
+     "type": "string",
+     "description": "Always INFERRED: these are estimates.",
+     "required": true,
+     "enum": [
+      "INFERRED"
+     ]
+    },
+    {
+     "name": "source_document",
+     "type": "string",
+     "description": "Section of the report the row was read from, relative to the parent folder.",
+     "required": true
+    },
+    {
+     "name": "last_verified",
+     "type": "date",
+     "description": "Date on which the row was last checked against that report.",
+     "required": true
+    },
+    {
+     "name": "notes",
+     "type": "string",
+     "description": "Conditions and what is not included."
+    }
+   ]
   }
  }
 }
