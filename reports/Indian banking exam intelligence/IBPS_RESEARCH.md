@@ -110,7 +110,7 @@ PO-XVI. VERIFIED-OFFICIAL [PC1](https://www.ibps.in/wp-content/uploads/Detailed-
 - The document list adds a second test: a caste that "does not find place in the Central List" gets no OBC reservation and must also apply as General. A state OBC listing alone is therefore not enough.
 - No other category can be claimed after registration and the edit window. A category error can be corrected only during that window.
 - A reserved-category candidate selected on general standards is not counted against a reserved post, but must still produce the caste certificate.
-- Category changes between GEN, EWS and OBC (NCL) are allowed once, in the edit window, for ₹200. VERIFIED-OFFICIAL [PC1](https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf)
+- In the edit window, GEN, EWS and OBC (NCL) candidates may change to each other or to SC, ST or PwBD. SC, ST and PwBD candidates may change only among those three. One correction is allowed, for ₹200, and a fee already paid is not refunded on a change to SC, ST or PwBD. VERIFIED-OFFICIAL [PC1](https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf)
 - Non-submission of the certificate "will render his/ her candidature invalid". VERIFIED-OFFICIAL [PC1](https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf)
 
 **Credit history** (VERIFIED-OFFICIAL by full-text check)

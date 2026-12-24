@@ -213,7 +213,7 @@ Sources: [NCBC report 2015](https://ncbc.nic.in/Writereaddata/Supplementary%20Cr
 
 | Recruiter | Central List wording | Extra paper named | Category change |
 |---|---|---|---|
-| IBPS (PO, SO, CSA, RRB) | Yes. Castes not in the Central List must apply as General | Certificate verified with the issuing authority | PO: GEN/EWS/OBC(NCL) change once, in the edit window, for ₹200; none after. VERIFIED-OFFICIAL [O1](https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf) |
+| IBPS (PO, SO, CSA, RRB) | Yes. Castes not in the Central List must apply as General | Certificate verified with the issuing authority | PO: GEN/EWS/OBC(NCL) may change once, to each other or to SC/ST/PwBD, in the edit window, for ₹200; none after. VERIFIED-OFFICIAL [O1](https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf) |
 | SBI PO | No such words found; Government of India format required | None recorded. The notice names the 08.09.1993 order | None after registration. VERIFIED-OFFICIAL [O5](https://sbi.bank.in/documents/77530/57941/18062026_1_Detailed_Adv.2026.pdf/1f1a9532-8a2f-6e59-08a0-616d62a497b1?t=1781759726353) |
 | SEBI | Not in the 2025 text; the 2022 FAQ sends State-list-only castes to "Unreserved" | Validity certificate where a State's Scrutiny Committee system applies | No fallback to General at interview |
 | SIDBI | Yes. Name must "tally letter by letter with Central Government list / notification" | Validity rule names only Maharashtra | Not recorded in the notes |
