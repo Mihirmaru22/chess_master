@@ -3,20 +3,24 @@ title: "Personalised preparation roadmap"
 last_verified: 2026-12-23
 recruitment_cycles_covered: "SBI PO and Clerk 2026-27; IBPS PO, SO and CSA XVI (2026); RRBs XV (2026); RBI PY 2026; SEBI Grade A 2025; NABARD Grade A 2026; insurers 2023-24 to 2026-27"
 stability_class: "Open recruitments and personal rules: C. Patterns, dates and vacancies: B. Study order: A"
-next_review_trigger: "RBI Grade A closes 2026-12-24 18:00; OICL full notice 2026-12-29; NABARD closes 2027-01-11; any SEBI Grade A notice; IBPS notifications (projected July 2027); every four weeks of logged study"
+next_review_trigger: "RBI Grade A closes 2026-12-24 18:00; OICL full notice 2026-12-29; NABARD closes 2027-01-11; any SEBI Grade A notice; IBPS notifications (projected July 2027); end-April and end-June 2027 hours checkpoints; every four weeks of logged study"
 ---
 
 # Personalised preparation roadmap
 
-**Recommendation (INFERRED judgement).** Make **IBPS SO IT Officer** the anchor and **RRB Officer Scale I in Gujarat** the second main target. Add IBPS PO, then SBI PO, as shared-syllabus attempts. Treat SEBI Grade A IT as a stretch goal and move it up the day a notice appears.
+**Recommendation (INFERRED judgement).** Prepare for **IBPS SO IT Officer** first and **RRB Officer Scale I in Gujarat** second, both in the 2027 season. Sit IBPS PO and SBI PO prelims as attempts on the shared syllabus. Move SEBI Grade A IT to first on the day a notice appears.
 
 This order rests on four things: the IT degree is worth most in the two IT exams, Professional Knowledge alone decides the IBPS SO IT main list, RRB offers the only priority officer post tied to Gujarat, and SEBI has few posts on an irregular calendar.
 
 **The plan assumes a sound maths and aptitude base.** Known arithmetic, algebra, probability and basic reasoning are refreshed, not taught again. The freed hours go to Professional Knowledge, banking awareness, bank-level puzzles and data interpretation, and descriptive English. Week 1 tests this assumption with a timed diagnostic and a full mock.
 
-**Weekly hours still decide what is realistic in 2027.** At 20 hours a week, RRB level is possible and IBPS SO IT falls short of full coverage by its projected main. At 30 hours, IBPS SO IT is covered by November and RRB with it becomes possible. Section 9 shows the arithmetic.
+**The main plan starts at 14 hours a week and rises by 30% every two months, up to 40.** It gives about 940 hours by the IBPS SO Main and 1180 by the RRB Main. Both targets are then possible at the low estimate. The month-by-month plan is in section 8.1.
 
-> **Read this first.** Date of birth, degree percentage, result date, university recognition, OBC-NCL status, weekly hours and work experience are unknown. No eligibility conclusion is made anywhere in this file. All hour figures are INFERRED, untested and describe syllabus coverage, not selection. Nothing here promises a result.
+**The weak point is August.** Hours are lowest before the prelims, and IBPS SO needs about 120 more than the plan has by then. High-yield prelims topics and the most-tested IT topics therefore come first.
+
+**The order depends on the increases.** Check at the end of April and again at the end of June. If weekly hours are still near 14, put RRB Scale I first and make IBPS SO IT the 2028 target (section 8.2).
+
+> **Read this first.** Date of birth, degree percentage, result date, university recognition, OBC-NCL status and work experience are unknown. Weekly hours are a planning assumption, not a record. No eligibility conclusion is made anywhere in this file. All hour figures are INFERRED, untested and describe syllabus coverage, not selection. Nothing here promises a result.
 
 **Labels.** VERIFIED-OFFICIAL: official document opened. REPORTED-T3: secondary site, or an official page seen only as a search extract. ANECDOTAL-T4: personal accounts. INFERRED: reasoning or arithmetic. PROJECTION: a future estimate. CONFLICT and NOT-FOUND mean what they say.
 
@@ -46,7 +50,7 @@ Three recruitments are open or about to open. All details below are REPORTED-T3,
 4. Claim OBC only if a valid non-creamy-layer certificate is already in hand. Otherwise the general age limit and general seats apply.
 5. General candidates reportedly get six attempts, so an application used only as practice may have a cost. For OBC candidates with reserved posts no limit is reported ([RBI notice, search extract](https://www.rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5241)).
 
-**What it can realistically give.** The exam is three weeks after a 28 December start. That is about 26 / 50 / 80 / 100 study hours at 10, 20, 30 and 40 hours a week (INFERRED). That covers a refresh and some timed practice, not full preparation. A sound aptitude base makes the paper a useful trial: reasoning and quant carry 100 of the 170 Paper I marks, and there is no finance or economics paper. Speed, awareness and the reported one-third penalty would still be new. Use it as a real timed test, not a main target. It is reported as the first general-stream Grade A direct recruitment, so [no past cut-off exists](https://www.mockmentor.in/rbi-grade-a). A second chance is tentatively listed for [notification in July and exam in September 2027](https://opportunities.rbi.org.in/downloads/Class_I_(Officers)_Annual_Recruitment_Calendar_2027.pdf).
+**What it can realistically give.** The exam is three weeks after a 28 December start. That is about 26 / 50 / 80 / 100 study hours at 10, 20, 30 and 40 hours a week, and 36 at the 14 hours of the main plan (INFERRED). That covers a refresh and some timed practice, not full preparation. A sound aptitude base makes the paper a useful trial: reasoning and quant carry 100 of the 170 Paper I marks, and there is no finance or economics paper. Speed, awareness and the reported one-third penalty would still be new. Use it as a real timed test, not a main target. It is reported as the first general-stream Grade A direct recruitment, so [no past cut-off exists](https://www.mockmentor.in/rbi-grade-a). A second chance is tentatively listed for [notification in July and exam in September 2027](https://opportunities.rbi.org.in/downloads/Class_I_(Officers)_Annual_Recruitment_Calendar_2027.pdf).
 
 ### 1.2 By 11 January: NABARD Grade A
 
@@ -66,7 +70,7 @@ Sources, all REPORTED-T3: [2026 advertisement extract](https://www.nabard.org/au
 
 **Suggestion (INFERRED).** Choose Computer/IT if the degree subjects are still fresh, because that study also serves IBPS SO and SEBI. The lower Phase I bar does not mean an easier selection: the reported IT final cut-off was above General. Even IT candidates earn all Phase I merit marks from general awareness, economic and social issues, and agriculture.
 
-**What it can realistically give.** Phase I is five weeks after a 28 December start: about 40 / 90 / 130 / 170 hours at 10, 20, 30 and 40 hours a week. The three NABARD-only blocks alone are estimated at 155-238 hours. Aptitude only qualifies in Phase I, so a sound base clears one hurdle but earns no shortlist marks. Treat this round as exposure unless those three subjects are already known.
+**What it can realistically give.** Phase I is five weeks after a 28 December start: about 40 / 90 / 130 / 170 hours at 10, 20, 30 and 40 hours a week, and 60 at 14 hours. In the main plan this is a trial. The three NABARD-only blocks alone are estimated at 155-238 hours. Aptitude only qualifies in Phase I, so a sound base clears one hurdle but earns no shortlist marks. Treat this round as exposure unless those three subjects are already known.
 
 ### 1.3 On 29 December: OICL
 
@@ -94,7 +98,7 @@ Sources, all REPORTED-T3: [2026 advertisement extract](https://www.nabard.org/au
 | Four-year engineering degree | Named in the IBPS SO and NABARD IT clauses | Decides both |
 | OBC-NCL: Central List entry, creamy-layer status, certificate date | Reserved posts and three extra years of age | Age limits, cut-offs and interview minimum. No fee reduction |
 | Gujarati or Hindi studied at school, and to which class | Clerk posts and RRB | SBI Clerk, IBPS CSA; RRB gives six months after joining |
-| Weekly study hours | Drives every plan below | Decides whether two targets are realistic |
+| Weekly study hours actually logged | The main plan assumes 14, rising 30% every two months to 40 | Decides whether two targets are realistic, and which comes first |
 | Work experience | Opens SIDBI IT (two years), RRB Scale II IT (one year) | Adds options, not needed for the main plan |
 | Diagnostic scores in quant, reasoning, English, IT | Tests the assumed sound base | Can shorten or lengthen the plan |
 | Willingness to live outside Gujarat, and to sell bank products | Most officer posts are all-India; branch jobs involve sales | Decides RRB against SO and SEBI |
@@ -266,14 +270,14 @@ INFERRED judgement from sections 3.1 to 3.5.
 
 ## 4. Ranked recommendation
 
-INFERRED judgement. It assumes a sound maths and aptitude base, no work experience and a date of birth inside the windows. Section 5 says what would change it.
+INFERRED judgement. It assumes the main plan in section 8.1, with weekly hours rising from 14 to 40, a sound maths and aptitude base, no work experience and a date of birth inside the windows. Section 5 says what would change it.
 
 | Rank | Exam | Role in the plan | Why here |
 |---|---|---|---|
-| 1 | **IBPS SO IT Officer** | Anchor | Professional Knowledge alone sets the main merit list, so IT study pays directly. English, reasoning and quant only need to clear their minimums, which a sound aptitude base should make easier. The branch is named and no percentage is set. IBPS runs it yearly |
-| 2 | **RRB Officer Scale I, Gujarat** | Second main target | The only priority officer post allotted within one State. No minimum percentage. 600 Gujarat posts in 2026. Prelims test only quant and reasoning, which suits a sound aptitude base |
-| 3 | **IBPS PO** | Shared attempt | Largest officer intake here: 7,565 posts. Prelims fall in the same weeks as IBPS SO and need the same core. Quant-type data analysis counts for merit, so the sound base earns marks |
-| 4 | **SBI PO** | Shared attempt | Better pay than the other banks and a wide career. The reported prelims bar is much higher, at about 66 of 100 against 50. A prelims-only try uses no attempt |
+| 1 | **IBPS SO IT Officer** | First target for 2027 | Professional Knowledge alone sets the main merit list, so IT study pays directly. English, reasoning and quant only need to clear their minimums, which a sound aptitude base should make easier. The branch is named and no percentage is set. IBPS runs it yearly |
+| 2 | **RRB Officer Scale I, Gujarat** | Second target for 2027; first if hours stay near 14 | The only priority officer post allotted within one State. No minimum percentage. 600 Gujarat posts in 2026. Prelims test only quant and reasoning, which suits a sound aptitude base |
+| 3 | **IBPS PO** | Prelims attempt on the shared core | Largest officer intake here: 7,565 posts. Prelims fall in the same weeks as IBPS SO and need the same core. Quant-type data analysis counts for merit, so the sound base earns marks |
+| 4 | **SBI PO** | Prelims attempt on the shared core | Better pay than the other banks and a wide career. The reported prelims bar is much higher, at about 66 of 100 against 50. A prelims-only try uses no attempt |
 | 5 | **SEBI Grade A IT** | Stretch goal, promoted on notice | Best use of the degree, and the best pay among the five priority exams. Quant only qualifies. But 22 posts drew about 931 applications each, and the calendar is irregular |
 | 6 | NABARD Grade A IT | Separate decision | Uses the IT degree, but needs 60% and 155-238 extra hours that serve few other exams |
 | 7 | RBI Grade A General | Shared attempt from the PO branch | Good pay and close to PO content, but the first year, 40 posts and a 55% rule |
@@ -282,20 +286,26 @@ INFERRED judgement. It assumes a sound maths and aptitude base, no work experien
 | 10 | NABARD Grade A General, SEBI General | Only with a real interest in the subject | They do not use the IT preparation |
 | Fallback | Clerk posts: RRB Office Assistant, IBPS CSA, SBI Clerk | Same preparation, State-tied | Little extra study beyond the core and awareness. Office Assistant may be applied for beside Scale I |
 
+**Why IBPS SO IT stays first at these hours.** Its main exam falls in November, after two months at 40 hours. By then the plan has about 870 hours on its syllabus, against 760-1100. The prelims in August are the risk, because Professional Knowledge is tested there too. RRB is second because its exams fall in late November and December, when the hours are highest, and it needs little beyond the core except awareness.
+
+**When RRB moves to first.** If the increases have not happened by the end of April or June, IBPS SO IT is out of reach in 2027. The rise has to reach about 24 hours a week by May for IBPS SO IT to be possible by its main.
+
 **Why SEBI is fifth, although it fits best.** The next date is unknown. The 2025 notice came on 30 October 2025, about 14 months ago. Earlier gaps between notices with IT posts ran from about 6 to 23 months. [No new notice was listed on 2026-12-23](https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes). A plan needs an exam that is known to come. IBPS SO IT study covers about 71% of the SEBI requirement (INFERRED), so little is lost by waiting.
 
-**What the sound base changes in this order.** It helps IBPS PO and SBI PO most, because data analysis counts for merit there. It brings IBPS PO close to RRB Scale I. It does not put a PO exam first, for three reasons:
+**What the sound base changes in this order.** It helps IBPS PO and SBI PO most, because data analysis counts for merit there. It brings IBPS PO close to RRB Scale I. It does not put a PO exam first, for four reasons:
 - PO level still needs more hours than IBPS SO IT: 890-1410 against 760-1100. The gap is awareness, mains-level practice and descriptive writing, not basic maths.
 - RRB needs fewer hours (700-1010), has a later main exam and stays in Gujarat.
+- The IBPS PO Main in early October comes too soon. The main plan has 809 hours by then, below the PO low estimate of 891 even if IT were dropped.
 - A sound aptitude base is common among bank candidates (INFERRED). The IT degree is the scarcer advantage.
 
 ## 5. What would change the ranking
 
 | If this turns out to be true | Then |
 |---|---|
-| About 20 hours a week or fewer are available | Move RRB Scale I to first and keep IBPS SO for the following cycle. Its prelims come latest and need no IT study |
-| About 30 hours a week are available | Keep the order. Prepare IBPS SO and RRB together; sit IBPS PO and SBI PO on the shared core |
-| About 40 hours a week are available, and all-India posting is acceptable | IBPS PO moves up to second as a full target |
+| Hours have not risen by the end of April or June, or stay at about 20 a week or fewer | Move RRB Scale I to first, with Office Assistant and IBPS CSA for Gujarat beside it. IBPS SO IT becomes the 2028 target and a trial in 2027 (section 8.2) |
+| Hours recover after that switch | IBPS SO IT returns to first if at least about 24 hours a week are logged from May, or for the 2028 cycle in any case |
+| About 30 hours a week are available from the start | Keep the order. The August prelims become much safer (section 8.7) |
+| About 40 hours a week are available from the start, and all-India posting is acceptable | IBPS PO moves up to second as a full target |
 | Staying in Gujarat is essential | RRB Scale I first, then Office Assistant, IBPS CSA and SBI Clerk for Gujarat |
 | Aggregate is below 55% | Drop both RBI officer exams, NABARD and insurer IT posts. The top five stay |
 | Aggregate is 55% to 59.99% | RBI Grade A stays open; RBI Grade B, NABARD and insurer IT posts drop out |
@@ -387,7 +397,7 @@ If time is short, drop probability, mensuration and data sufficiency first. Keep
 | 6 | Information security | Growing in recalled papers |
 | 7 | Software engineering, web and cloud, architecture, AI and data | Wider coverage at the end |
 
-- **IBPS SO tests Professional Knowledge in prelims and mains since 2026.** Do not leave IT until after the aptitude stages. Start it in month 1 and raise it to about a third of weekly time by month 4.
+- **IBPS SO tests Professional Knowledge in prelims and mains since 2026.** Do not leave IT until after the aptitude stages. In the main plan IT takes about a quarter of the time from January to July. It rises in August and becomes the largest block in September and October.
 - Each wrong main answer costs 0.5 marks (INFERRED from two-mark questions and a one-fourth penalty).
 - Statistics and probability can be treated as revision only where an official IT list names them: numerical and statistical computing in the [SIDBI list](https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf) (VERIFIED-OFFICIAL) and the [NABARD extract](https://www.nabard.org/auth/writereaddata/CareerNotices/0908241332computer-information-technology.pdf) (REPORTED-T3). IBPS SO and SEBI do not list it.
 - IT hours already assume relearning by an IT graduate. No further cut is made.
@@ -396,7 +406,7 @@ If time is short, drop probability, mensuration and data sufficiency first. Keep
 ### 7.4 Part 4: General and banking awareness (stage 4, 180-270 h)
 
 - IBPS SO IT has no awareness paper. RRB, IBPS PO, SBI PO, the clerks, RBI, NABARD and SEBI Phase I all do.
-- Spread it out: 2 to 3 hours a week of current affairs for about 26 weeks before the target main. Weekly notes, monthly revision.
+- Spread it out: 2 to 3 hours a week of current affairs for about 26 weeks before the target main. Weekly notes, monthly revision. The main plan starts later, with a light digest from July and full work from September.
 - Static order: banking system and products; RBI functions and monetary policy; financial markets; economy, budget and survey; schemes; digital payments; static facts last.
 - Never memorise a rate without its date. Repo rate, deposit limits and scheme figures change.
 - Add basic computer awareness for RRB: 40 questions in 15 minutes, which should suit an IT graduate.
@@ -429,7 +439,7 @@ Reported or official patterns behind this table are in `UNIFIED_SYLLABUS.md` and
 
 Counts and hours are INFERRED planning figures and include review.
 
-- Take the first full mock in week 1, then one every two weeks, weekly from month 5, and two or three a week in the last month.
+- Take the first full mock in week 1, then one every two to three weeks, weekly from May, and two or three a week in the last month before prelims.
 - Match the mock to the exam. Section lengths differ: 20 minutes each in IBPS, 25 and 20 in RRB prelims.
 - Review for at least as long as the test took. Sort errors into: did not know, too slow, careless, should have skipped.
 - Guess only after removing options. With five options and a one-fourth penalty, a blind guess is worth nothing on average (INFERRED).
@@ -467,7 +477,7 @@ Interview weights are VERIFIED-OFFICIAL for SBI, IBPS, RRB and SEBI, and REPORTE
 - Practise spoken answers with another person after each main exam. Do not wait for the result.
 - Check every document against the notice before the interview: percentage proof, result date and OBC-NCL certificate date.
 
-## 8. Plans for 3, 6, 9 and 12 months, sound maths and aptitude base
+## 8. Study plans, sound maths and aptitude base
 
 All INFERRED. Hours available = weeks × weekly hours × 0.85, to allow for missed days. *Covered* means the hours reach the high estimate. *Possible* means they reach only the low estimate. A percentage is the share of the midpoint reached. Coverage is not selection.
 
@@ -492,6 +502,155 @@ The sound base saves only 80 to 130 hours, because maths concepts are a small pa
 - Mocks: separate rows below, with review time included.
 - Interview preparation and extra maintenance practice: not included. Use the hours after a main exam.
 
+
+### 8.1 Main plan: 14 hours a week, rising 30% every two months, capped at 40
+
+**Result (INFERRED, untested).** About 940 study hours by the IBPS SO Main and 1180 by the RRB Main. That is enough for both targets at the low estimate, not the high one. The August prelims come before the hours have grown, and that is the weak point.
+
+**Assumptions**
+- Each step adds 30% to the previous figure, every two months: 14, 18.2, 23.7, 30.8, then 40 hours. The next step would be 52, so the plan caps it at 40.
+- Study starts on 28 December 2026. Each step begins on the first of the month: March, May, July and September.
+- 15% is taken off for missed time, as everywhere in this file. All 2027 and 2028 exam dates are PROJECTIONS that repeat the 2026 calendar.
+
+**What the hours reach**
+
+| Exam | Projected date | Hours by then | Compared with | If all hours went to it | What this plan has actually put in | Flat 14 hours |
+|---|---|---|---|---|---|---|
+| SBI PO prelims | 1 Aug 2027 | 533 h | prelims only 460-660 | possible | 398 h on the prelims core: 72% of midpoint; 58 h under the low estimate | 367 h: 66% of midpoint; 89 h under the low estimate |
+| IBPS PO prelims | 22 Aug 2027 | 611 h | prelims only 460-660 | possible | 440 h on the prelims core: 79% of midpoint; 16 h under the low estimate | 403 h: 72% of midpoint; 54 h under the low estimate |
+| IBPS SO prelims, with Professional Knowledge | 29 Aug 2027 | 638 h | SO IT 760-1100 | 69% of midpoint; 119 h under the low estimate | 454 h core and 173 h IT | 415 h: 45% of midpoint; 342 h under the low estimate |
+| IBPS PO Main | 4 Oct 2027 | 809 h | PO level 890-1410 | 70% of midpoint; 82 h under the low estimate | No mains-level PO work is scheduled | 476 h: 41% of midpoint; 415 h under the low estimate |
+| IBPS CSA prelims | 10 Oct 2027 | 838 h | prelims only 460-660 | covered | 492 h on the prelims core: possible | 486 h: possible |
+| IBPS SO Main | 1 Nov 2027 | 945 h | SO IT 760-1100 | possible | 871 h: possible | 524 h: 56% of midpoint; 233 h under the low estimate |
+| RRB Scale I prelims | 21 Nov 2027 | 1042 h | prelims only 460-660 | covered | 525 h on the prelims core: possible | 558 h: possible |
+| RRB Scale I Main | 20 Dec 2027 | 1183 h | clerk level 700-1010 | covered | 822 h: possible | 607 h: 71% of midpoint; 89 h under the low estimate |
+| IBPS SO IT and RRB together | 20 Dec 2027 | 1183 h | both 1000-1450 | possible | 1183 h: possible | 607 h: 50% of midpoint; 389 h under the low estimate |
+
+Two columns matter here. *If all hours went to it* tests one target alone. *What this plan has actually put in* counts only the hours useful for that exam, because IT and the prelims core share the same weeks.
+
+**The weak point: before August**
+- By the IBPS SO prelims the plan has 638 hours in all. The full IBPS SO level needs at least 756, so it is about 119 short.
+- IT study leaves the prelims core about 58 hours under its low estimate at the SBI PO prelims. The gap closes by the end of August.
+- So order matters more than volume. Start with percentage, ratio, average, simplification, series, quadratics, basic data interpretation, puzzles and seating.
+- In IT, do DBMS and SQL, networks, operating systems, data structures and information security first. These six topics take 138-203 hours, and the plan has 178 for IT by the end of August.
+- Treat SBI PO prelims as a trial of speed. Give up neither IT nor the core for it.
+
+**Month-by-month hours**
+
+| Month 2027 | Hours a week | Hours counted (85%) | Known quant and reasoning | Bank-level sets | English | Prelims mocks, sectionals | IT Professional Knowledge | Awareness, computer | Mains mocks | Planned | Running total |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| January | 14 | 60 | 25 | 4 | 10 | 5 | 16 | - | - | 60 | 60 |
+| February | 14 | 48 | 17 | 7 | 7 | 4 | 12 | - | - | 47 | 107 |
+| March | 18.2 | 69 | 23 | 18 | 10 | 4 | 14 | - | - | 69 | 176 |
+| April | 18.2 | 66 | 20 | 19 | 11 | 5 | 11 | - | - | 66 | 242 |
+| May | 23.7 | 89 | 14 | 27 | 15 | 9 | 24 | - | - | 89 | 331 |
+| June | 23.7 | 86 | 12 | 25 | 14 | 11 | 24 | - | - | 86 | 417 |
+| July | 30.8 | 116 | 13 | 27 | 16 | 26 | 30 | 4 | - | 116 | 533 |
+| August | 30.8 | 116 | 9 | 15 | 12 | 26 | 47 | 7 | - | 116 | 649 |
+| September | 40 | 146 | 5 | 8 | 7 | 4 | 92 | 30 | - | 146 | 795 |
+| October | 40 | 151 | 5 | 9 | 8 | 4 | 91 | 33 | - | 150 | 945 |
+| November | 40 | 146 | 3 | 5 | 2 | 12 | - | 96 | 28 | 146 | 1091 |
+| December, to the 20th | 40 | 92 | 1 | 1 | 2 | - | - | 54 | 34 | 92 | 1183 |
+| **Total** | | | **147** | **165** | **114** | **110** | **361** | **224** | **62** | **1183** | |
+| Estimate for the block | | | 133-193 | 141-207 | 94-141 | 88-116 | 300-449 | 180-272 | 60-78 | 1000-1450 | |
+| Share of the midpoint | | | 90% | 95% | 97% | 108% | 96% | 99% | 90% | 97% | |
+
+INFERRED. The split is a judgement; a script checked that every month fits its available hours and that every block passes its low estimate. After 20 December about 58 hours remain for interview preparation and the IBPS CSA mains.
+
+Current affairs start light in July and take real time only from September. That is shorter than the 26 weeks suggested in section 7.4. A monthly digest has to fill the gap for June to August.
+
+**Month-by-month goals**
+
+| Month 2027 | Goals | Exam events (PROJECTION unless notified) |
+|---|---|---|
+| January | Diagnostic and one full mock in week 1. Refresh percentage, ratio, average, simplification. Grammar rules. DBMS | RBI Grade A on 18 January, notified: trial at 36 h |
+| February | Refresh the easy reasoning topics, series and quadratics. SQL. First puzzle sets | NABARD Phase I on 1 February, notified: trial at 60 h |
+| March | Puzzles and basic data interpretation in most sessions. Networks | NABARD Phase II only if shortlisted |
+| April | Seating. Remaining arithmetic in timed sets. Networks finished. **Checkpoint 1** | Renew the OBC-NCL certificate after 1 April |
+| May | Caselets, error detection, para jumbles. Weekly full mocks. Operating systems | - |
+| June | Input-output, critical reasoning. Data structures. **Checkpoint 2** | SBI PO applications |
+| July | Two mocks a week. Information security. Monthly current-affairs digest starts, about 1 hour a week | IBPS PO and SO applications |
+| August | Mocks for the exam that is next. Timed Professional Knowledge sets, 25 questions in 20 minutes | SBI PO, IBPS PO and IBPS SO prelims |
+| September | Algorithms, programming, OOP. Banking system and RBI functions | RRB applications |
+| October | Software engineering, web, architecture, AI. IT paper mocks. Two short descriptive tasks | IBPS CSA prelims; IBPS PO Main if shortlisted |
+| November | IBPS SO Main on the first day of the month. Then RRB prelims speed, awareness and basic computer | IBPS SO Main; RRB prelims |
+| December | RRB mains mocks and current-affairs revision to the 20th. Then interview preparation and IBPS CSA mains | RRB Main; IBPS CSA mains |
+
+**Sample weeks**
+
+| Day | 14 hours (January to February) | About 24 hours (May to June) | 40 hours (September to October) |
+|---|---|---|---|
+| Mon | **1.75 h**: 1.25 known topics; 0.5 grammar | **3.5 h**: 1.5 IT; 1.25 puzzles; 0.75 English | **6.5 h**: 4 IT; 1.5 awareness; 1 puzzles |
+| Tue | **1.75 h**: 1.25 DBMS or SQL; 0.5 known topics | **3.5 h**: 1.25 known topics; 1.25 data interpretation; 1 English | **6.5 h**: 4 IT; 1.5 awareness; 1 English |
+| Wed | **1.75 h**: 1.25 known topics; 0.5 reading | **3.5 h**: 1.5 IT; 1.25 seating; 0.75 English | **6.5 h**: 4 IT; 1.5 awareness; 1 data interpretation |
+| Thu | **1.75 h**: 1.25 networks; 0.5 vocabulary and reading | **3.5 h**: 1.5 IT; 1 known topics; 1 English | **6.5 h**: 4 IT; 1.5 awareness; 1 known topics |
+| Fri | Rest | Rest | **6.5 h**: 4 IT; 1.5 awareness; 1 English |
+| Sat | **4 h**: 1.5 puzzle and data interpretation sets; 1 mock or sectional; 0.75 known topics; 0.75 reading | **6 h**: 2.75 full mock with review, or sectionals; 1.5 bank-level sets; 1.25 known topics; 0.5 English | **7.5 h**: 4.5 IT paper mock with review; 1 awareness; 1 sectional; 0.5 bank-level sets; 0.5 known topics |
+| Sun | **3 h**: 1.75 mixed timed sets and error notebook; 1.25 IT | **4 h**: 2.25 IT with a timed set; 1.75 bank-level sets | Rest |
+| **Total** | **14 h**, counted as 11.9 | **24 h**, counted as 20.4 | **40 h**, counted as 34.0 |
+
+From November the 40 hours change: about 25 for awareness and computer, 10 for mains mocks and 5 for speed practice.
+
+**Checkpoints that decide the order**
+
+| When | On plan | Not on plan | Then |
+|---|---|---|---|
+| End of April | About 242 hours logged; March and April averaged about 15 logged hours a week | Close to 211 hours, or still about 12 a week | The increase has not happened. Switch to the fallback in section 8.2: RRB Scale I first, IBPS SO IT as the 2028 target |
+| End of June | About 417 hours logged; May and June averaged about 20 a week | Close to 314 hours, or under about 17 a week | Same switch. Sit the August IBPS SO prelims as a trial only |
+
+**If the rise stops part of the way**
+
+| Weekly hours stop rising at | By IBPS SO prelims | By IBPS SO Main, against 760-1100 | By RRB Main, against 700-1010 | Both by RRB Main, against 1000-1450 |
+|---|---|---|---|---|
+| 14 (no increase) | 415 h | 524 h: 56% of midpoint; 233 h under the low estimate | 607 h: 71% of midpoint; 89 h under the low estimate | 50% of midpoint; 389 h under the low estimate |
+| 18.2 from March | 507 h | 649 h: 70% of midpoint; 108 h under the low estimate | 757 h: possible | 62% of midpoint; 239 h under the low estimate |
+| 23.7 from May | 587 h | 771 h: possible | 911 h: possible | 74% of midpoint; 85 h under the low estimate |
+| 30.8 from July | 638 h | 877 h: possible | 1060 h: covered | possible |
+| 40 from September (the plan) | 638 h | 945 h: possible | 1183 h: covered | possible |
+
+Each cell assumes all hours go to the target named. A rise that stops at about 18 hours still supports RRB. IBPS SO IT needs the step to about 24 hours, and both together need about 31.
+
+**Sustaining 40 hours**
+- Six and a half hours a day, six days a week, is close to a full-time job. It will be hard to combine with one (INFERRED).
+- Keep one full rest day. Take a lighter week before each increase, and do not raise hours in a week with an exam.
+- If a week goes wrong, cut in this order: static general knowledge; Python and computer architecture; probability, mensuration and data sufficiency; extra sectional tests.
+- Do not cut mock review, DBMS, networks, operating systems or, from September, current affairs.
+- If accuracy falls for two weeks while hours rise, go back one step. 26 good hours are worth more than 34 tired ones.
+
+### 8.2 Fallback: a flat 14 hours a week
+
+Use this if the increases do not happen. The order changes: **RRB Officer Scale I in Gujarat becomes the 2027 target**, with RRB Office Assistant and IBPS CSA for Gujarat on the same preparation. IBPS SO IT becomes the main 2028 target and is only a trial in 2027. IBPS PO and SBI PO stay as shared-core attempts.
+
+- By the RRB Main there are 607 hours. The low estimate is 696, so the plan falls about 90 hours short.
+- By the IBPS SO Main there are 524 hours against 760-1100.
+
+| Block | Hours by 20 Dec 2027 | Estimate | Share of the low estimate |
+|---|---|---|---|
+| Known quant and reasoning | 125 | 133-193 | 94% |
+| Bank-level sets | 125 | 141-207 | 89% |
+| English | 85 | 94-141 | 90% |
+| Prelims mocks and sectionals | 75 | 88-116 | 85% |
+| Awareness and basic computer | 145 | 180-272 | 81% |
+| Mains mocks | 52 | 60-78 | 87% |
+| **Total** | **607** | 700-1010 | 87% |
+
+**Ways to close the gap for RRB (INFERRED)**
+- Study 16 to 17 hours a week throughout. The exact break-even is 16.1.
+- Or add about 8 hours a week in the last three months.
+- Or drop probability, mensuration and the two data sufficiency topics. That saves 38-54 hours, so it does not close the gap alone.
+
+**Carry-over to 2028.** At a flat 14 hours the total reaches about 1034 by late August 2028 and 1142 by the end of October 2028, against 1000-1450 for IBPS SO IT and RRB together.
+
+| Period | Focus |
+|---|---|
+| January to March 2028 | RRB interview if shortlisted. DBMS and SQL, networks |
+| April to June 2028 | Operating systems, data structures, security, programming. One mock every two weeks to keep the core alive |
+| July to August 2028 | Timed Professional Knowledge sets and weekly prelims mocks before the IBPS SO prelims |
+
+The total assumes that 2027 learning is kept through revision. If it is not, more hours are needed.
+
+**Comparison plans at constant hours.** Sections 8.3 to 8.7 keep weekly hours fixed at 10, 20, 30 or 40. Use them to see what another pace would give.
+
 | Time | 10 h a week | 20 h a week | 30 h a week | 40 h a week |
 |---|---|---|---|---|
 | 3 months | Refresh done; bank-level sets started | Refresh done; high-yield core nearly done | Refresh and high-yield core done; first mocks | Same, with about four fifths of prelims coverage |
@@ -499,7 +658,7 @@ The sound base saves only 80 to 130 hours, because maths concepts are a small pa
 | 9 months | About three fifths of prelims coverage | Prelims covered | Clerk, IBPS SO IT, PO or SEBI IT level possible, one at a time | Clerk or IBPS SO IT level covered; PO or SEBI IT level possible |
 | 12 months | About four fifths of prelims coverage | Clerk or IBPS SO IT level possible | Clerk or IBPS SO IT level covered; PO or SEBI IT level possible | Any one of clerk, IBPS SO IT, PO or SEBI IT level covered |
 
-### 8.1 Three months (to late March 2027)
+### 8.3 Three months (to late March 2027)
 
 | Weekly h | Hours available | Stages finished, in order | Prelims only | Clerk level | IBPS SO IT | PO level | SEBI IT |
 |---|---|---|---|---|---|---|---|
@@ -516,7 +675,7 @@ The sound base saves only 80 to 130 hours, because maths concepts are a small pa
 - **What it could realistically reach:** at 20 hours, the refresh and most of the high-yield core. At 30 hours, both. At 40 hours, about four fifths of prelims coverage. No target is fully covered at any of these hours. RBI Grade A or NABARD in this period would be a trial.
 - **Decide at the end:** recalculate the plan from logged hours, accuracy and seconds per question.
 
-### 8.2 Six months (to late June 2027)
+### 8.4 Six months (to late June 2027)
 
 | Weekly h | Hours available | Stages finished, in order | Prelims only | Clerk level | IBPS SO IT | PO level | SEBI IT |
 |---|---|---|---|---|---|---|---|
@@ -533,7 +692,7 @@ The sound base saves only 80 to 130 hours, because maths concepts are a small pa
 - **What it could realistically reach:** at 10 hours, about two fifths of prelims coverage. At 20 hours, about four fifths. At 30 hours, prelims level covered. At 40 hours, clerk or IBPS SO IT level also possible.
 - **Decide at the end:** choose which August prelims are main targets and which are practice.
 
-### 8.3 Nine months (to late September 2027)
+### 8.5 Nine months (to late September 2027)
 
 | Weekly h | Hours available | Stages finished, in order | Prelims only | Clerk level | IBPS SO IT | PO level | SEBI IT |
 |---|---|---|---|---|---|---|---|
@@ -549,7 +708,7 @@ The sound base saves only 80 to 130 hours, because maths concepts are a small pa
 - **What it could realistically reach:** at 20 hours, prelims level covered, and about 71 to 78% of IBPS SO IT or RRB level. At 30 hours, any one of RRB, IBPS SO IT, PO or SEBI IT level is possible, at the low estimate. At 40 hours, RRB and IBPS SO IT level are each covered, taken one at a time.
 - **Decide at the end:** if IT accuracy is low, protect RRB and move IBPS SO to the next cycle.
 
-### 8.4 Twelve months (to late December 2027)
+### 8.6 Twelve months (to late December 2027)
 
 | Weekly h | Hours available | Stages finished, in order | Prelims only | Clerk level | IBPS SO IT | PO level | SEBI IT |
 |---|---|---|---|---|---|---|---|
@@ -566,11 +725,11 @@ The sound base saves only 80 to 130 hours, because maths concepts are a small pa
 - **What it could realistically reach:** at 10 hours, about four fifths of prelims coverage. At 20 hours, prelims covered and either RRB or IBPS SO IT level possible. At 30 hours, either of those covered, and PO or SEBI IT level possible. At 40 hours, any one of the four covered, and PO plus IBPS SO IT together possible.
 - **If nothing is cleared:** the core carries into 2028. Keep only maintenance practice in aptitude and move hours to the weakest paper.
 
-### 8.5 Month-by-month hours, checked against the totals
+### 8.7 Month-by-month hours, checked against the totals
 
 INFERRED. Each column was checked by script: planned hours equal the hours available after the 15% allowance, to within rounding. The last column compares the year with the midpoint of the block's estimate. A month here is a twelfth of a year. The split inside a block is a judgement.
 
-**30 hours a week: IBPS SO IT and RRB Scale I together (main plan)**
+**30 hours a week: IBPS SO IT and RRB Scale I together**
 
 | Block | Month 1 | Months 2-3 | Months 4-6 | Months 7-9 | Months 10-12 | Year | Estimate for the block | Share of its midpoint |
 |---|---|---|---|---|---|---|---|---|
@@ -635,7 +794,7 @@ The buffer covers a bad month, a SEBI notice or interviews. IBPS PO's projected 
 
 At this pace, leave IT and awareness until the core is finished, and aim at RRB or clerk posts in a later season.
 
-### 8.6 Limits on these plans
+### 8.8 Limits on these plans
 
 - They describe syllabus coverage, not selection. Selection also depends on vacancies, category cut-offs, the shift and other candidates. No result is promised.
 - An exam inside the first six months is better treated as a real test of pace than as the main target.
@@ -645,6 +804,24 @@ At this pace, leave IT and awareness until the core is finished, and aim at RRB 
 ## 9. Can the study hours reach the exam dates?
 
 INFERRED, computed for a start on 28 December 2026. Projected dates repeat the 2026 calendar, except RBI months, which are tentative in RBI's calendar. Cells show hours available and the status against the estimate named in the fourth column.
+
+**Main plan, 14 hours rising to 40**
+
+| Exam | Projected date | Hours by then | Status if all hours went to it | Flat 14 hours |
+|---|---|---|---|---|
+| SBI PO prelims | 1 Aug 2027 | 533 | prelims only: possible | 367: 66% of midpoint; 89 h under the low estimate |
+| IBPS PO prelims | 22 Aug 2027 | 611 | prelims only: possible | 403: 72% of midpoint; 54 h under the low estimate |
+| IBPS SO prelims, with PK | 29 Aug 2027 | 638 | SO IT: 69% of midpoint; 119 h under the low estimate | 415: 45% of midpoint; 342 h under the low estimate |
+| IBPS PO Main | 4 Oct 2027 | 809 | PO level: 70% of midpoint; 82 h under the low estimate | 476: 41% of midpoint; 415 h under the low estimate |
+| IBPS CSA prelims | 10 Oct 2027 | 838 | prelims only: covered | 486: possible |
+| IBPS SO Main | 1 Nov 2027 | 945 | SO IT: possible | 524: 56% of midpoint; 233 h under the low estimate |
+| RRB Scale I prelims | 21 Nov 2027 | 1042 | prelims only: covered | 558: possible |
+| RRB Scale I Main | 20 Dec 2027 | 1183 | clerk level: covered | 607: 71% of midpoint; 89 h under the low estimate |
+| IBPS SO IT and RRB, both prepared | 20 Dec 2027 | 1183 | both: possible | 607: 50% of midpoint; 389 h under the low estimate |
+
+RRB's row overstates the position, because the main plan spends 361 of those hours on IT. The hours that serve RRB come to about 820, which is *possible*, not *covered*. Section 8.1 shows both counts.
+
+**Comparison at constant weekly hours**
 
 | Exam | Projected date | Weeks from 28 Dec 2026 | Compared with | 10 h/week | 20 h/week | 30 h/week | 40 h/week |
 |---|---|---|---|---|---|---|---|
@@ -662,6 +839,7 @@ INFERRED, computed for a start on 28 December 2026. Projected dates repeat the 2
 
 **How to read it**
 - For IBPS SO IT the full requirement is needed at prelims, because Professional Knowledge is now tested there. A candidate can still sit it with partial coverage.
+- The main plan falls between the 20 and 30 hour columns. It is close to the 20-hour column at the August prelims and nearer to the 30-hour column by December.
 - At 20 hours a week, prelims coverage is possible by August and covered by November. RRB level is possible by its projected main. IBPS SO IT reaches about four fifths of its midpoint by November, just under the low estimate.
 - At 30 hours a week, IBPS SO IT level is possible at its prelims and covered by its main. RRB with it is possible. PO level is possible by the October main only near the low estimate.
 - At 40 hours a week, IBPS SO IT is covered by August, and IBPS SO IT with RRB is covered by December.
@@ -692,7 +870,7 @@ Stage 5 is listed after stage 3 only for counting. In practice IT runs beside st
 ## 10. If SEBI publishes a notice
 
 - SEBI gave little warning in recent rounds. Phase I came 44 to 72 days after the notice in the 2025, 2024 and both 2022 cycles (INFERRED from dates in the [2025](https://www.sebi.gov.in/sebi_data/careerfiles/oct-2025/1761782417659.pdf), [2024](https://www.sebi.gov.in/sebi_data/careerfiles/jun-2024/1718044637098.pdf), [July 2022](https://www.sebi.gov.in/sebi_data/careerfiles/jul-2022/1657761158710.pdf) and [January 2022](https://www.sebi.gov.in/sebi_data/careerfiles/jan-2022/1641377325976.pdf) notices).
-- A candidate at IBPS SO IT level needs about 260-430 more hours. Without that base the whole SEBI plan needs 960-1460. So SEBI is realistic only if the IT base already exists.
+- A candidate at IBPS SO IT level needs about 260-430 more hours. Without that base the whole SEBI plan needs 960-1460. So SEBI is realistic only if the IT base already exists. Even at 40 hours a week, 260-430 hours take about 8 to 13 weeks, while the notice gives 6 to 10. In the main plan the IT base is ready only from about November 2027.
 - On the day of the notice: check the degree clause, age date, Phase II format and OBC certificate rule. A missing certificate at interview means [no fallback to the General category](https://www.sebi.gov.in/sebi_data/careerfiles/oct-2025/1761782417659.pdf) (VERIFIED-OFFICIAL, 2025).
 - Phase I needs 30%, 40% and 40% overall. It does not count for merit. Give most time to the Phase II IT paper and English writing.
 - Applying to IT and General together was allowed in 2025, with two fees. General needs a different Phase II paper, so the second application is worth it only with time to study finance.
@@ -706,7 +884,8 @@ Targets are INFERRED working levels, not cut-offs.
 | Every 4 weeks | Logged hours, accuracy and seconds per question by topic | Below about 70% untimed: repeat the topic before adding speed |
 | Week 1 | Diagnostic and first full mock | Below the pass mark in a part: use the weak-base hours for those topics only |
 | End of month 1 | Mental arithmetic at 95%; known topics at target seconds | Keep a daily speed drill. Do not delay bank-level sets |
-| End of month 3 | Real hours against planned hours | Scale all later stages by the same ratio |
+| End of April 2027 | About 242 logged hours, and about 15 a week since March | Switch to RRB first and IBPS SO IT in 2028 (section 8.2) |
+| End of June 2027 | About 417 logged hours, and about 20 a week since May | Same switch |
 | Before August prelims | Mock scores against the bars in section 3.2, with a margin | Treat the exam as practice; protect the later target |
 | Two weeks after each prelims | Actual performance by section | Move time to the section nearest its minimum |
 | After the main season | Which stage was missed, and by how much | Reset the ranking with section 5 |
@@ -715,6 +894,8 @@ Targets are INFERRED working levels, not cut-offs.
 
 - The ranking is a judgement. Another person with the same facts could reasonably put RRB or IBPS PO first.
 - The sound-base reductions are judgements: concept hours cut to a quarter and questions to three quarters, on known topics only. The diagnostic is the test of them.
+- The main plan depends on hours that have not been studied yet. About two thirds of them fall after June 2027. The 30% rise is an assumption, and 40 hours a week may not last.
+- Without the 40-hour cap, 52 hours a week from November would add only about 71 hours by the RRB Main.
 - No applicant count was found for IBPS SO or RRB, so their competition can only be read from cut-offs.
 - Cut-offs for SBI, IBPS, RRB, RBI and NABARD come from exam sites. The first IBPS SO cycle with Professional Knowledge in prelims was 2026, so its bar has no history.
 - NABARD's ₹62,500 basic is shown in a 2026 advertisement extract, while the salary notes treat the new scale as unconfirmed.
